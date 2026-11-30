@@ -54,11 +54,11 @@ public class NotificationHandler : Window {
     public override void Draw() {
         windowWasMoved = ImGui.GetWindowPos() != initialPos;
 
-        WindowName = windowWasMoved ? "###deathRecapPopup" : "(Drag me somewhere)###deathRecapPopup";
+        WindowName = windowWasMoved ? "###deathRecapPopup" : Loc.T("(Drag me somewhere)") + "###deathRecapPopup";
 
         var elapsed = (DateTime.Now - popupDeath?.TimeOfDeath)?.TotalSeconds;
         if (!plugin.Window.IsOpen && elapsed < 30) {
-            var label = $"Show Death Recap ({30 - elapsed:N0}s)";
+            var label = Loc.F("Show Death Recap ({0:N0}s)", 30 - elapsed);
             if (popupDeath?.PlayerName is { } playerName)
                 label = AppendCenteredPlayerName(label, playerName);
 
@@ -110,10 +110,10 @@ public class NotificationHandler : Window {
                 break;
             case NotificationStyle.Chat:
                 var chatMsg = HasAuthor(plugin.Configuration.ChatType)
-                    ? new SeString(chatLinkPayload, new TextPayload(" has died "), new UIForegroundPayload(710), new TextPayload("[ Show Death Recap ]"),
+                    ? new SeString(chatLinkPayload, new TextPayload(Loc.T(" has died ")), new UIForegroundPayload(710), new TextPayload(Loc.T("[ Show Death Recap ]")),
                         new UIForegroundPayload(0), new DeathNotificationPayload(death.TimeOfDeath.Ticks, death.PlayerId), RawPayload.LinkTerminator)
                     : new SeString(chatLinkPayload, new UIForegroundPayload(1), new TextPayload(death.PlayerName), new UIForegroundPayload(0),
-                        new TextPayload(" has died "), new UIForegroundPayload(710), new TextPayload("[ Show Death Recap ]"), new UIForegroundPayload(0),
+                        new TextPayload(Loc.T(" has died ")), new UIForegroundPayload(710), new TextPayload(Loc.T("[ Show Death Recap ]")), new UIForegroundPayload(0),
                         new DeathNotificationPayload(death.TimeOfDeath.Ticks, death.PlayerId), RawPayload.LinkTerminator);
                 Service.ChatGui.Print(new XivChatEntry { Message = chatMsg, Type = plugin.Configuration.ChatType, Name = death.PlayerName });
                 break;

@@ -15,12 +15,12 @@ public record Death {
             var timeSpan = DateTime.Now.Subtract(TimeOfDeath);
 
             if (timeSpan <= TimeSpan.FromSeconds(60))
-                return $"{timeSpan.Seconds} seconds ago";
+                return Loc.F("{0} seconds ago", timeSpan.Seconds);
 
             if (timeSpan <= TimeSpan.FromMinutes(60))
-                return timeSpan.Minutes > 1 ? $"{timeSpan.Minutes} minutes ago" : "about a minute ago";
+                return timeSpan.Minutes > 1 ? Loc.F("{0} minutes ago", timeSpan.Minutes) : Loc.T("about a minute ago");
 
-            return timeSpan.Hours > 1 ? $"{timeSpan.Hours} hours ago" : "about an hour ago";
+            return timeSpan.Hours > 1 ? Loc.F("{0} hours ago", timeSpan.Hours) : Loc.T("about an hour ago");
         }
     }
 }

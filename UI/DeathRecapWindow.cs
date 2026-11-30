@@ -61,14 +61,14 @@ public class DeathRecapWindow : Window {
             if (ImGuiComponents.IconButton("FilterButton", FontAwesomeIcon.Filter))
                 ImGui.OpenPopup("death_recap_filter");
             if (ImGui.IsItemHovered()) {
-                ImGui.SetTooltip("Filter events");
+                ImGui.SetTooltip(Loc.T("Filter events"));
             }
 
             if (plugin.Configuration.ShowCombatHistogram)
                 ImGui.EndDisabled();
 
             if (ImGui.BeginPopup("death_recap_filter")) {
-                ImGui.TextUnformatted("Row filters");
+                ImGui.TextUnformatted(Loc.T("Row filters"));
 
                 void FlagCheckbox(string label, EventFilter flag) {
                     var b = plugin.Configuration.EventFilter.HasFlag(flag);
@@ -81,10 +81,10 @@ public class DeathRecapWindow : Window {
                     plugin.Configuration.Save();
                 }
 
-                FlagCheckbox("Show damage", EventFilter.Damage);
-                FlagCheckbox("Show healing", EventFilter.Healing);
-                FlagCheckbox("Show debuffs", EventFilter.Debuffs);
-                FlagCheckbox("Show buffs", EventFilter.Buffs);
+                FlagCheckbox(Loc.T("Show damage"), EventFilter.Damage);
+                FlagCheckbox(Loc.T("Show healing"), EventFilter.Healing);
+                FlagCheckbox(Loc.T("Show debuffs"), EventFilter.Debuffs);
+                FlagCheckbox(Loc.T("Show buffs"), EventFilter.Buffs);
                 ImGui.EndPopup();
             }
 
@@ -95,7 +95,7 @@ public class DeathRecapWindow : Window {
             }
 
             if (ImGui.IsItemHovered()) {
-                ImGui.SetTooltip(plugin.Configuration.ShowCombatHistogram ? "Switch to detailed view" : "Switch to histogram (experimental)");
+                ImGui.SetTooltip(plugin.Configuration.ShowCombatHistogram ? Loc.T("Switch to detailed view") : Loc.T("Switch to histogram (experimental)"));
             }
 
             ImGui.SameLine(0, 15);
@@ -103,18 +103,18 @@ public class DeathRecapWindow : Window {
                 ImGui.OpenPopup("death_recap_clearall");
 
             if (ImGui.IsItemHovered()) {
-                ImGui.SetTooltip("Clear all events");
+                ImGui.SetTooltip(Loc.T("Clear all events"));
             }
 
             if (ImGui.BeginPopup("death_recap_clearall")) {
-                ImGui.TextUnformatted("Are you sure?");
-                if (ImGui.Button("Yes")) {
+                ImGui.TextUnformatted(Loc.T("Are you sure?"));
+                if (ImGui.Button(Loc.T("Yes"))) {
                     plugin.DeathsPerPlayer.Clear();
                     ImGui.CloseCurrentPopup();
                 }
 
                 ImGui.SameLine();
-                if (ImGui.Button("No")) {
+                if (ImGui.Button(Loc.T("No"))) {
                     ImGui.CloseCurrentPopup();
                 }
 
@@ -130,7 +130,7 @@ public class DeathRecapWindow : Window {
 
             ImGui.PopFont();
             if (ImGui.IsItemHovered()) {
-                ImGui.SetTooltip("Copy combat events as JSON");
+                ImGui.SetTooltip(Loc.T("Copy combat events as JSON"));
             }
 #endif
 
@@ -142,14 +142,14 @@ public class DeathRecapWindow : Window {
 
             ImGui.PopFont();
             if (ImGui.IsItemHovered()) {
-                ImGui.SetTooltip("Configuration");
+                ImGui.SetTooltip(Loc.T("Configuration"));
             }
 
             ImGui.Separator();
 
             ImGui.Columns(2);
             ImGui.SetColumnWidth(0, 160 * ImGuiHelpers.GlobalScale);
-            ImGui.TextUnformatted("Deaths");
+            ImGui.TextUnformatted(Loc.T("Deaths"));
             ImGui.Spacing();
             for (var index = deaths.Count - 1; index >= 0; index--) {
                 ImGui.PushID(index);
@@ -171,7 +171,7 @@ public class DeathRecapWindow : Window {
 
     public override void OnClose() {
         if (plugin.Configuration.ShowTip && !hasShownTip) {
-            Service.ChatGui.Print("[DeathRecap] Tip: You can reopen this window using /dr or /deathrecap");
+            Service.ChatGui.Print(Loc.T("[DeathRecap] Tip: You can reopen this window using /dr or /deathrecap"));
             hasShownTip = true;
         }
     }
@@ -185,7 +185,7 @@ public class DeathRecapWindow : Window {
         }
 
         ImGui.AlignTextToFramePadding();
-        ImGui.TextUnformatted("Player");
+        ImGui.TextUnformatted(Loc.T("Player"));
         ImGui.SameLine();
         ImGui.SetNextItemWidth(200 * ImGuiHelpers.GlobalScale);
         if (ImGui.BeginCombo("", selectedPlayerName)) {
@@ -218,12 +218,12 @@ public class DeathRecapWindow : Window {
         if (ImGui.BeginTable("deathrecap", 6,
                 ImGuiTableFlags.Borders | ImGuiTableFlags.NoBordersInBody | ImGuiTableFlags.ScrollY | ImGuiTableFlags.Resizable | ImGuiTableFlags.Reorderable |
                 ImGuiTableFlags.Hideable)) {
-            ImGui.TableSetupColumn("Time", ImGuiTableColumnFlags.WidthFixed);
-            ImGui.TableSetupColumn("Amount", ImGuiTableColumnFlags.WidthFixed);
-            ImGui.TableSetupColumn("Ability");
-            ImGui.TableSetupColumn("Source");
-            ImGui.TableSetupColumn("HP Before");
-            ImGui.TableSetupColumn("Status Effects");
+            ImGui.TableSetupColumn(Loc.T("Time"), ImGuiTableColumnFlags.WidthFixed);
+            ImGui.TableSetupColumn(Loc.T("Amount"), ImGuiTableColumnFlags.WidthFixed);
+            ImGui.TableSetupColumn(Loc.T("Ability"));
+            ImGui.TableSetupColumn(Loc.T("Source"));
+            ImGui.TableSetupColumn(Loc.T("HP Before"));
+            ImGui.TableSetupColumn(Loc.T("Status Effects"));
             ImGui.TableHeadersRow();
 
             if (death != null)
@@ -249,7 +249,7 @@ public class DeathRecapWindow : Window {
 
                             ImGui.TableNextColumn(); // Ability
                             ImGui.AlignTextToFramePadding();
-                            ImGui.TextUnformatted("Regen");
+                            ImGui.TextUnformatted(Loc.T("Regen"));
 
                             ImGui.TableNextColumn(); // Source
 
@@ -268,7 +268,7 @@ public class DeathRecapWindow : Window {
 
                             ImGui.TableNextColumn(); // Ability
                             ImGui.AlignTextToFramePadding();
-                            ImGui.TextUnformatted("DoT damage");
+                            ImGui.TextUnformatted(Loc.T("DoT damage"));
 
                             ImGui.TableNextColumn(); // Source
 
@@ -288,15 +288,15 @@ public class DeathRecapWindow : Window {
 
                             if (ImGui.IsItemHovered()) {
                                 ImGui.BeginTooltip();
-                                ImGui.TextUnformatted($"{dt.DamageType} Damage");
+                                ImGui.TextUnformatted(Loc.F("{0} Damage", dt.DamageType));
                                 if (dt.Crit)
-                                    ImGui.TextUnformatted("Critical Hit");
+                                    ImGui.TextUnformatted(Loc.T("Critical Hit"));
                                 if (dt.DirectHit)
-                                    ImGui.TextUnformatted("Direct Hit (+25%)");
+                                    ImGui.TextUnformatted(Loc.T("Direct Hit (+25%)"));
                                 if (dt.Parried)
-                                    ImGui.TextUnformatted("Parried (-20%)");
+                                    ImGui.TextUnformatted(Loc.T("Parried (-20%)"));
                                 if (dt.Blocked)
-                                    ImGui.TextUnformatted("Blocked (-15%)");
+                                    ImGui.TextUnformatted(Loc.T("Blocked (-15%)"));
                                 ImGui.EndTooltip();
                             }
 
@@ -478,11 +478,11 @@ public class DeathRecapWindow : Window {
                 switch (eCur) {
                     case CombatEvent.Healed h: {
                         ImGui.AlignTextToFramePadding();
-                        ImGui.TextUnformatted("Healed for");
+                        ImGui.TextUnformatted(Loc.T("Healed for"));
                         ImGui.SameLine(0, 4);
                         ImGuiHelper.TextColored(numCol, $"{h.Amount:N0}");
                         ImGui.SameLine(0, 4);
-                        ImGui.TextUnformatted("from");
+                        ImGui.TextUnformatted(Loc.T("from"));
                         ImGui.SameLine(0, 6);
                         if (GetIconImage(h.Icon) is { } img) {
                             InlineIcon(img);
@@ -490,16 +490,16 @@ public class DeathRecapWindow : Window {
 
                         ImGuiHelper.TextColored(ColorAction, $"{h.Action}");
                         ImGui.SameLine(0, 4);
-                        ImGui.TextUnformatted($"by {h.Source ?? ""}.");
+                        ImGui.TextUnformatted(Loc.F("by {0}.", h.Source ?? ""));
                         break;
                     }
                     case CombatEvent.DamageTaken dt: {
                         ImGui.AlignTextToFramePadding();
-                        ImGui.TextUnformatted("Took");
+                        ImGui.TextUnformatted(Loc.T("Took"));
                         ImGui.SameLine(0, 4);
                         ImGuiHelper.TextColored(numCol, $"{dt.Amount:N0}");
                         ImGui.SameLine(0, 4);
-                        ImGui.TextUnformatted("from");
+                        ImGui.TextUnformatted(Loc.T("from"));
                         ImGui.SameLine(0, 6);
                         if (GetIconImage(dt.Icon) is { } img) {
                             InlineIcon(img);
@@ -507,23 +507,23 @@ public class DeathRecapWindow : Window {
 
                         ImGuiHelper.TextColored(ColorAction, $"{dt.Action}");
                         ImGui.SameLine(0, 4);
-                        ImGui.TextUnformatted($"by {dt.Source ?? ""}.");
+                        ImGui.TextUnformatted(Loc.F("by {0}.", dt.Source ?? ""));
 
                         break;
                     }
                     case CombatEvent.DoT dt:
-                        ImGui.TextUnformatted("Took");
+                        ImGui.TextUnformatted(Loc.T("Took"));
                         ImGui.SameLine(0, 4);
                         ImGuiHelper.TextColored(numCol, $"{dt.Amount:N0}");
                         ImGui.SameLine(0, 4);
-                        ImGui.TextUnformatted("from damage over time effect.");
+                        ImGui.TextUnformatted(Loc.T("from damage over time effect."));
                         break;
                     case CombatEvent.HoT hot:
-                        ImGui.TextUnformatted("Recovered");
+                        ImGui.TextUnformatted(Loc.T("Recovered"));
                         ImGui.SameLine(0, 4);
                         ImGuiHelper.TextColored(numCol, $"{hot.Amount:N0}");
                         ImGui.SameLine(0, 4);
-                        ImGui.TextUnformatted("HP from healing over time effect.");
+                        ImGui.TextUnformatted(Loc.T("HP from healing over time effect."));
                         break;
                 }
 
@@ -531,7 +531,7 @@ public class DeathRecapWindow : Window {
                     $"HP: {eCur.Snapshot.CurrentHp:N0} ({(float)eCur.Snapshot.CurrentHp / eCur.Snapshot.MaxHp:P1}) → {eCur.Snapshot.CurrentHp + change:N0} ({(float)(eCur.Snapshot.CurrentHp + change) / eCur.Snapshot.MaxHp:P1})");
 
                 if (eCur.Snapshot.StatusEffects is { Count: > 0 } statusEffects) {
-                    ImGui.TextUnformatted("Status Effects");
+                    ImGui.TextUnformatted(Loc.T("Status Effects"));
                     var printSeparator = false;
                     var statusSheet = Service.DataManager.GetExcelSheet<Status>();
                     foreach (var category in statusEffects.Select(s => (Status: statusSheet.GetRow(s.Id), s.StackCount))
@@ -729,7 +729,7 @@ public class DeathRecapWindow : Window {
             bbMin.Y + (bbMax.Y - bbMin.Y - textSiye.Y) * 0.5f), 0xFFFFFFFF, text);
 
         if (overkill > 0 && ImGui.IsItemHovered()) {
-            ImGui.SetTooltip($"Overkill by {overkill:N0}");
+            ImGui.SetTooltip(Loc.F("Overkill by {0:N0}", overkill));
         }
     }
 

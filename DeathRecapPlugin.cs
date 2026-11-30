@@ -30,6 +30,7 @@ public class DeathRecapPlugin : IDalamudPlugin {
 
     public DeathRecapPlugin(IDalamudPluginInterface pluginInterface) {
         Service.Initialize(pluginInterface);
+        Loc.Init(pluginInterface);
 
         Configuration = Configuration.Get(pluginInterface);
         Window = new DeathRecapWindow(this);
@@ -47,7 +48,7 @@ public class DeathRecapPlugin : IDalamudPlugin {
         pluginInterface.UiBuilder.OpenMainUi += () => Window.Toggle();
         pluginInterface.UiBuilder.OpenConfigUi += () => ConfigWindow.Toggle();
         Service.Framework.Update += FrameworkOnUpdate;
-        var commandInfo = new CommandInfo((_, _) => Window.Toggle()) { HelpMessage = "Open the death recap window" };
+        var commandInfo = new CommandInfo((_, _) => Window.Toggle()) { HelpMessage = Loc.T("Open the death recap window") };
         Service.CommandManager.AddHandler("/deathrecap", commandInfo);
         Service.CommandManager.AddHandler("/dr", commandInfo);
 
@@ -76,5 +77,6 @@ public class DeathRecapPlugin : IDalamudPlugin {
         Service.Framework.Update -= FrameworkOnUpdate;
         Service.CommandManager.RemoveHandler("/deathrecap");
         Service.CommandManager.RemoveHandler("/dr");
+        Loc.Dispose();
     }
 }

@@ -12,8 +12,7 @@
 
 - `AGENTS.md`: points future branch work to this maintenance record.
 - `docs/TW_API13_CHANGES.md`: records lineage, compatibility evidence, build results, and pending runtime checks.
-
-Production source, dependencies, interface text, manifest input, and version are identical to the upstream base. No Taiwan-specific production fix was identified.
+- Traditional Chinese (Taiwan) interface localization: added `Loc.cs`, embedded `Localization/zh-TW.json` (72 catalog entries) in `DeathRecap.csproj`, recorded the string audit in `docs/zh-TW-inventory.tsv`, and wrapped player-facing UI, tooltip, popup, command help, and chat strings in `DeathRecapPlugin.cs`, `Events/CombatEventCapture.cs`, `Events/Death.cs`, `UI/ConfigWindow.cs`, `UI/DeathRecapWindow.cs`, and `UI/NotificationHandler.cs` with `Loc.T`/`Loc.F` (active only when Dalamud's `UiLanguage == "tw"`, falling back to English otherwise). Hard-coded the manifest `punchline` and `description` in `DeathRecap.yaml`.
 
 Reference changes reviewed and skipped (counts are per category, with paths grouped by purpose rather than changed lines):
 
@@ -63,6 +62,7 @@ Pending in the Taiwan client:
 - Capture self and party deaths, damage, direct healing, DoT/HoT, status changes, and source mitigation; confirm action/status names and icons from the client sheets.
 - Check the unchanged packed layouts `AddStatusEffect` in `Game/EffectResult.cs` and `StatusEffectAddEntry` in `Game/EffectResultEntry.cs`, including effect count, status ID, stack count, duration, and source actor. The reference changes no offsets or layouts. Signature matches do not validate packet layout or detour ABI.
 - Confirm HP/barrier snapshots (`Extensions.cs`), filters, notification modes, retention, detailed view, and the existing experimental histogram against live combat events.
+- With Dalamud language set to `tw`, open `/dr` and configuration, trigger a death notification (popup and chat link), and verify all labels, tooltips, relative timestamps, and chat messages display in Traditional Chinese; then switch Dalamud to English and verify the windows and notifications revert to English.
 
 No user decision blocks branch publication. Runtime confirmation remains a separate acceptance step.
 

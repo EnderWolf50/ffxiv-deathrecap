@@ -1,16 +1,16 @@
 name: Death Recap
 author: Kouzukii
-punchline: Quickly figure out what killed you or your party members!
+punchline: 快速找出讓你或小隊隊員死亡的原因！
 description: |-
-  Quickly figure out what killed you or your party members!
+  快速找出讓你或小隊隊員死亡的原因！
 
-  Shows:
-  - Healing
-  - Damage taken
-  - Debuffs
-  - Buffs
-  - Barriers
-  - Addle, Feint, Reprisal on damage source
+  顯示內容：
+  - 治療
+  - 受到的傷害
+  - 減益效果
+  - 增益效果
+  - 護罩
+  - 傷害來源上的昏亂、牽制、雪仇
 repo_url: https://github.com/Kouzukii/ffxiv-deathrecap
 tags:
   - death

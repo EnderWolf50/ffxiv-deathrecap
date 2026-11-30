@@ -1,0 +1,465 @@
+id	file	line	state	priority	en	terms	zh	note
+3109c0cb94	Configuration.cs	46	translate	P1	Self	Self=自己#Addon:3991:0	自己	
+3df4137dd5	Configuration.cs	47	translate	P1	Party	Party=小隊#Addon:310:0	小隊	
+407c851c1b	Configuration.cs	48	translate	P1	Others	Others=其他玩家#Addon:12369:0	其他玩家	
+edd97e7260	Configuration.cs	54	external-schema	-	Capture{0}			v0 config migration key
+894706b8d5	Configuration.cs	55	external-schema	-	{0}Notification			v0 config migration key
+b6e086cb9a	Configuration.cs	56	external-schema	-	{0}NotificationOnlyInstances			v0 config migration key
+fff695bbee	DeathRecap.yaml	3	hardcoded	P0	Quickly figure out what killed you or your party members!	Party Members=小隊隊員#Addon:960:0	快速找出讓你或小隊隊員死亡的原因！	
+b7ad758481	DeathRecap.yaml	4	hardcoded	P0	Quickly figure out what killed you or your party members!\n\nShows:\n- Healing\n- Damage taken\n- Debuffs\n- Buffs\n- Barriers\n- Addle, Feint, Reprisal on damage source	Party Members=小隊隊員#Addon:960:0;!Healing=恢復資訊#Addon:1927:0;!Damage Taken=總受傷量#Addon:11349:0;Addle=昏亂#Action:7560:0;Feint=牽制#Action:7549:0;Reprisal=雪仇#Action:7535:0	快速找出讓你或小隊隊員死亡的原因！\n\n顯示內容：\n- 治療\n- 受到的傷害\n- 減益效果\n- 增益效果\n- 護罩\n- 傷害來源上的昏亂、牽制、雪仇	
+1a8b1218e7	DeathRecapPlugin.cs	41	preserve	-	DeathRecap			
+505a9428c8	DeathRecapPlugin.cs	51	translate	P0	Open the death recap window		開啟 Death Recap 視窗	
+5849e15198	DeathRecapPlugin.cs	52	preserve	-	/deathrecap			
+332abbcdb8	DeathRecapPlugin.cs	53	preserve	-	/dr			
+4f8697cd5a	DeathRecapPlugin.cs	59	log	-	Failed to add dummy data			
+78bdf926e6	DeathRecapPlugin.cs	78	preserve	-	/deathrecap			
+78bcb46351	DeathRecapPlugin.cs	79	preserve	-	/dr			
+64df86145f	DummyData.cs	13	preserve	-	Testing			DEBUG-only dummy data
+d9c5d215c9	DummyData.cs	14	preserve	-	2022-09-30T18:10:37.0213944+02:00			
+25f4548808	DummyData.cs	17	preserve	-	Astrologian			DEBUG-only dummy data
+161192a7ab	DummyData.cs	19	preserve	-	Essential Dignity			DEBUG-only dummy data
+4da2188d9b	DummyData.cs	23	preserve	-	2022-09-30T18:09:31.4717205+02:00			
+e4482466dc	DummyData.cs	42	preserve	-	Sage			DEBUG-only dummy data
+79d08bb3d9	DummyData.cs	45	preserve	-	Kerachole			DEBUG-only dummy data
+7376384384	DummyData.cs	46	preserve	-	Damage taken is reduced.			DEBUG-only dummy data
+8103e22a60	DummyData.cs	47	preserve	-	2022-09-30T18:09:33.9858002+02:00			
+ceefc146da	DummyData.cs	54	preserve	-	Sage			DEBUG-only dummy data
+7f91eede2a	DummyData.cs	57	preserve	-	Kerakeia			DEBUG-only dummy data
+912ca90fd2	DummyData.cs	58	preserve	-	Regenerating HP over time.			DEBUG-only dummy data
+c37744e56c	DummyData.cs	59	preserve	-	2022-09-30T18:09:33.985809+02:00			
+564d77f39a	DummyData.cs	64	preserve	-	2022-09-30T18:09:34.9231187+02:00			
+c0e29f9444	DummyData.cs	69	preserve	-	2022-09-30T18:09:37.9438292+02:00			
+1fac0402c2	DummyData.cs	74	preserve	-	2022-09-30T18:09:40.9158899+02:00			
+a27c5bab0d	DummyData.cs	81	preserve	-	Sage			DEBUG-only dummy data
+7cffd9db9b	DummyData.cs	84	preserve	-	Lucid Dreaming			DEBUG-only dummy data
+3d9fcf77ae	DummyData.cs	85	preserve	-	Restoring MP over time.			DEBUG-only dummy data
+84c2826e29	DummyData.cs	86	preserve	-	2022-09-30T18:09:41.3950098+02:00			
+c54ccd3b31	DummyData.cs	91	preserve	-	2022-09-30T18:09:43.9296323+02:00			
+c30ec2a4a6	DummyData.cs	96	preserve	-	2022-09-30T18:09:46.9368415+02:00			
+fc3f13ab6c	DummyData.cs	103	preserve	-	Reaper			DEBUG-only dummy data
+621bc7abdf	DummyData.cs	106	preserve	-	Arcane Circle			DEBUG-only dummy data
+7441cc06e8	DummyData.cs	107	preserve	-	Damage dealt is increased.			DEBUG-only dummy data
+7c9cbe9d42	DummyData.cs	108	preserve	-	2022-09-30T18:09:51.2637863+02:00			
+e65d36df0f	DummyData.cs	115	preserve	-	Reaper			DEBUG-only dummy data
+b2bc8d8f6d	DummyData.cs	118	preserve	-	Circle of Sacrifice			DEBUG-only dummy data
+2f6d3819ea	DummyData.cs	119	preserve	-	Grants Immortal Sacrifice to the reaper who applied this effect after successfully landing a weaponskill or spell.			DEBUG-only dummy data
+902fdf7e04	DummyData.cs	120	preserve	-	2022-09-30T18:09:51.2637952+02:00			
+6e2e07d342	DummyData.cs	127	preserve	-	Astrologian			DEBUG-only dummy data
+8bf51ae905	DummyData.cs	130	preserve	-	Horoscope			DEBUG-only dummy data
+16ad9e4687	DummyData.cs	131	preserve	-	Primed to receive the healing effects of Horoscope.			DEBUG-only dummy data
+1878025d9c	DummyData.cs	132	preserve	-	2022-09-30T18:09:51.8537222+02:00			
+9f576e1ff4	DummyData.cs	139	preserve	-	Machinist			DEBUG-only dummy data
+3c4ed34082	DummyData.cs	142	preserve	-	Tactician			DEBUG-only dummy data
+aeb2f9ca46	DummyData.cs	143	preserve	-	Damage taken is reduced.			DEBUG-only dummy data
+d026ec9ee8	DummyData.cs	144	preserve	-	2022-09-30T18:09:52.305156+02:00			
+a96b9b051c	DummyData.cs	148	preserve	-	Sage			DEBUG-only dummy data
+5c28bae99b	DummyData.cs	150	preserve	-	Eukrasian Prognosis			DEBUG-only dummy data
+0f9e6ca0a8	DummyData.cs	154	preserve	-	2022-09-30T18:09:52.5276339+02:00			
+038d9459ed	DummyData.cs	175	preserve	-	Proto-Carbuncle			DEBUG-only dummy data
+647d83493e	DummyData.cs	177	preserve	-	Sonic Howl			DEBUG-only dummy data
+9fd8f32613	DummyData.cs	183	preserve	-	2022-09-30T18:09:53.1037732+02:00			
+7483d579fc	DummyData.cs	209	preserve	-	Sage			DEBUG-only dummy data
+4522f8afe7	DummyData.cs	212	preserve	-	Eukrasian Prognosis			DEBUG-only dummy data
+a518e08219	DummyData.cs	213	preserve	-	A magicked barrier is nullifying damage.			DEBUG-only dummy data
+aad628ba7c	DummyData.cs	216	preserve	-	2022-09-30T18:09:53.5204295+02:00			
+220037f313	DummyData.cs	221	preserve	-	Astrologian			DEBUG-only dummy data
+dc48b6e995	DummyData.cs	223	preserve	-	Horoscope			DEBUG-only dummy data
+df0fe9bd4c	DummyData.cs	227	preserve	-	2022-09-30T18:09:58.3747536+02:00			
+2ecaa4d7b7	DummyData.cs	248	preserve	-	Gunbreaker			DEBUG-only dummy data
+d342dc3e01	DummyData.cs	251	preserve	-	Heart of Light			DEBUG-only dummy data
+541bf77892	DummyData.cs	252	preserve	-	Magic damage taken is reduced.			DEBUG-only dummy data
+c15ddfda65	DummyData.cs	253	preserve	-	2022-09-30T18:09:58.4440242+02:00			
+db7fee6ffc	DummyData.cs	260	preserve	-	Sage			DEBUG-only dummy data
+96c656deda	DummyData.cs	263	preserve	-	Zoe			DEBUG-only dummy data
+d464f446b2	DummyData.cs	264	preserve	-	Healing magic potency of next spell cast is increased.			DEBUG-only dummy data
+a4b94b8010	DummyData.cs	265	preserve	-	2022-09-30T18:09:58.7843269+02:00			
+bbb8df897b	DummyData.cs	269	preserve	-	Proto-Carbuncle			DEBUG-only dummy data
+2283d59df4	DummyData.cs	271	preserve	-	Ruby Glow			DEBUG-only dummy data
+f28b011ed9	DummyData.cs	277	preserve	-	2022-09-30T18:10:00.2567368+02:00			
+1f7b8ebffe	DummyData.cs	296	preserve	-	Sage			DEBUG-only dummy data
+23bcd32877	DummyData.cs	298	preserve	-	Pneuma			DEBUG-only dummy data
+535f4131ee	DummyData.cs	302	preserve	-	2022-09-30T18:10:00.4860326+02:00			
+f9e7156e14	DummyData.cs	321	preserve	-	Astrologian			DEBUG-only dummy data
+3e5aa49da2	DummyData.cs	323	preserve	-	Celestial Opposition			DEBUG-only dummy data
+1e33a61ade	DummyData.cs	327	preserve	-	2022-09-30T18:10:03.1179048+02:00			
+8d89b4cb6c	DummyData.cs	347	preserve	-	Astrologian			DEBUG-only dummy data
+7ad6ab8ab8	DummyData.cs	350	preserve	-	Opposition			DEBUG-only dummy data
+0a16bd0fcc	DummyData.cs	351	preserve	-	Regenerating HP over time.			DEBUG-only dummy data
+932beb1e33	DummyData.cs	352	preserve	-	2022-09-30T18:10:04.5000781+02:00			
+58136566eb	DummyData.cs	357	preserve	-	2022-09-30T18:10:04.9511633+02:00			
+c3206a49ae	DummyData.cs	364	preserve	-	Sage			DEBUG-only dummy data
+28f7462949	DummyData.cs	367	preserve	-	Physis II			DEBUG-only dummy data
+ae9b880e95	DummyData.cs	368	preserve	-	Regenerating HP over time.			DEBUG-only dummy data
+5d9f1c3da8	DummyData.cs	369	preserve	-	2022-09-30T18:10:06.6040586+02:00			
+df2ca83ebc	DummyData.cs	376	preserve	-	Sage			DEBUG-only dummy data
+5af778d294	DummyData.cs	379	preserve	-	Autophysis			DEBUG-only dummy data
+8342785443	DummyData.cs	380	preserve	-	HP recovery via healing actions is increased.			DEBUG-only dummy data
+133a3f230f	DummyData.cs	381	preserve	-	2022-09-30T18:10:06.6040674+02:00			
+2321ae3f01	DummyData.cs	386	preserve	-	2022-09-30T18:10:07.9374975+02:00			
+1e4422d2d2	DummyData.cs	393	preserve	-	Sage			DEBUG-only dummy data
+4f5bf22090	DummyData.cs	396	preserve	-	Kerachole			DEBUG-only dummy data
+fd29751439	DummyData.cs	397	preserve	-	Damage taken is reduced.			DEBUG-only dummy data
+ca5c7f9713	DummyData.cs	398	preserve	-	2022-09-30T18:10:09.1391312+02:00			
+7c41c400c2	DummyData.cs	405	preserve	-	Sage			DEBUG-only dummy data
+2e929a0d66	DummyData.cs	408	preserve	-	Kerakeia			DEBUG-only dummy data
+af90d130c2	DummyData.cs	409	preserve	-	Regenerating HP over time.			DEBUG-only dummy data
+2911aeed1d	DummyData.cs	410	preserve	-	2022-09-30T18:10:09.1391411+02:00			
+1e285316ab	DummyData.cs	415	preserve	-	2022-09-30T18:10:10.9106977+02:00			
+3d07045171	DummyData.cs	420	preserve	-	2022-09-30T18:10:13.9443522+02:00			
+1432a1aa3f	DummyData.cs	425	preserve	-	2022-09-30T18:10:16.9444801+02:00			
+0a267dc4ca	DummyData.cs	429	preserve	-	Proto-Carbuncle			DEBUG-only dummy data
+a935a25bcc	DummyData.cs	431	preserve	-	Venom Pool			DEBUG-only dummy data
+33f385767c	DummyData.cs	437	preserve	-	2022-09-30T18:10:17.3821939+02:00			
+0d61a95762	DummyData.cs	458	preserve	-	Proto-Carbuncle			DEBUG-only dummy data
+db5ebe881e	DummyData.cs	461	preserve	-	Magic Vulnerability Up			DEBUG-only dummy data
+ff2338840c	DummyData.cs	462	preserve	-	Magic damage taken is increased.			DEBUG-only dummy data
+cdb6459ad9	DummyData.cs	463	preserve	-	2022-09-30T18:10:18.0280336+02:00			
+385276db4a	DummyData.cs	468	preserve	-	2022-09-30T18:10:19.9310721+02:00			
+5621a13d41	DummyData.cs	472	preserve	-	Earthly Star			DEBUG-only dummy data
+4a6aaaaf67	DummyData.cs	474	preserve	-	Stellar Explosion			DEBUG-only dummy data
+d4d64864ee	DummyData.cs	478	preserve	-	2022-09-30T18:10:20.2713138+02:00			
+b694461c9b	DummyData.cs	497	preserve	-	Sage			DEBUG-only dummy data
+872ff93d0e	DummyData.cs	499	preserve	-	Eukrasian Prognosis			DEBUG-only dummy data
+9eeb7ce9fb	DummyData.cs	503	preserve	-	2022-09-30T18:10:22.0075268+02:00			
+1c3e8a502b	DummyData.cs	524	preserve	-	Sage			DEBUG-only dummy data
+2db0454aeb	DummyData.cs	527	preserve	-	Eukrasian Prognosis			DEBUG-only dummy data
+51cdf0210c	DummyData.cs	528	preserve	-	A magicked barrier is nullifying damage.			DEBUG-only dummy data
+017ab95458	DummyData.cs	531	preserve	-	2022-09-30T18:10:22.9448611+02:00			
+13c2b7f9fb	DummyData.cs	539	preserve	-	2022-09-30T18:10:22.9448717+02:00			
+63f443de05	DummyData.cs	544	preserve	-	Sage			DEBUG-only dummy data
+422f6e2518	DummyData.cs	546	preserve	-	Eukrasian Diagnosis			DEBUG-only dummy data
+30533ede29	DummyData.cs	550	preserve	-	2022-09-30T18:10:25.4941126+02:00			
+7032a1a321	DummyData.cs	572	preserve	-	2022-09-30T18:10:25.930989+02:00			
+9d25b5e922	DummyData.cs	580	preserve	-	2022-09-30T18:10:25.9309947+02:00			
+8198ecdc1d	DummyData.cs	588	preserve	-	Sage			DEBUG-only dummy data
+1e4073b114	DummyData.cs	591	preserve	-	Surecast			DEBUG-only dummy data
+b95a3b78ad	DummyData.cs	592	preserve	-	Spells cannot be interrupted by taking damage.			DEBUG-only dummy data
+7990548307	DummyData.cs	593	preserve	-	2022-09-30T18:10:28.7365375+02:00			
+98f98dde3d	DummyData.cs	598	preserve	-	2022-09-30T18:10:28.9309607+02:00			
+d23b57f8c0	DummyData.cs	603	preserve	-	2022-09-30T18:10:28.930965+02:00			
+9172790496	DummyData.cs	610	preserve	-	Sage			DEBUG-only dummy data
+8da6dba949	DummyData.cs	613	preserve	-	Panhaimatinon			DEBUG-only dummy data
+bbaa4d6dc4	DummyData.cs	615	preserve	-	Stacks are consumed to restore the Panhaima barrier each time it is absorbed. Grants a healing effect when duration expires, its potency based on the number of remaining stacks.			DEBUG-only dummy data
+0f9280aae3	DummyData.cs	618	preserve	-	2022-09-30T18:10:29.6255502+02:00			
+b7d761933d	DummyData.cs	626	preserve	-	Sage			DEBUG-only dummy data
+3bf0112e26	DummyData.cs	629	preserve	-	Panhaima			DEBUG-only dummy data
+2dfb84ffaa	DummyData.cs	630	preserve	-	A magicked barrier is nullifying damage.			DEBUG-only dummy data
+0f0dc42f25	DummyData.cs	633	preserve	-	2022-09-30T18:10:29.6255603+02:00			
+9a291cbb80	DummyData.cs	638	preserve	-	Sage			DEBUG-only dummy data
+e88fa6e949	DummyData.cs	640	preserve	-	Eukrasian Diagnosis			DEBUG-only dummy data
+9553b5abe5	DummyData.cs	644	preserve	-	2022-09-30T18:10:30.6188893+02:00			
+227d59ec85	DummyData.cs	668	preserve	-	Sage			DEBUG-only dummy data
+0a97750cc6	DummyData.cs	671	preserve	-	Eukrasian Diagnosis			DEBUG-only dummy data
+bce4229252	DummyData.cs	672	preserve	-	A magicked barrier is nullifying damage.			DEBUG-only dummy data
+0a950e11c4	DummyData.cs	675	preserve	-	2022-09-30T18:10:31.2851132+02:00			
+2bba2dbf5a	DummyData.cs	683	preserve	-	Gunbreaker			DEBUG-only dummy data
+686d0ada99	DummyData.cs	686	preserve	-	Heart of Corundum			DEBUG-only dummy data
+4388cbba45	DummyData.cs	687	preserve	-	Damage taken is reduced.			DEBUG-only dummy data
+d2b0602826	DummyData.cs	690	preserve	-	2022-09-30T18:10:31.5564633+02:00			
+4bb6e748b7	DummyData.cs	698	preserve	-	Gunbreaker			DEBUG-only dummy data
+d81bebb625	DummyData.cs	701	preserve	-	Clarity of Corundum			DEBUG-only dummy data
+3391857145	DummyData.cs	702	preserve	-	Damage taken is reduced.			DEBUG-only dummy data
+203343fd3e	DummyData.cs	704	preserve	-	2022-09-30T18:10:31.5564732+02:00			
+9e9207fbe0	DummyData.cs	712	preserve	-	Gunbreaker			DEBUG-only dummy data
+265d3ba474	DummyData.cs	715	preserve	-	Catharsis of Corundum			DEBUG-only dummy data
+b5b9819c1f	DummyData.cs	717	preserve	-	HP will be restored automatically upon falling below a certain level or expiration of effect duration.			DEBUG-only dummy data
+b8ed01c239	DummyData.cs	720	preserve	-	2022-09-30T18:10:31.5564771+02:00			
+929ddcdeda	DummyData.cs	728	preserve	-	2022-09-30T18:10:31.9446469+02:00			
+19c07f331d	DummyData.cs	736	preserve	-	2022-09-30T18:10:31.9446514+02:00			
+7bad2db3cb	DummyData.cs	744	preserve	-	2022-09-30T18:10:31.9446675+02:00			
+7fb0be898b	DummyData.cs	749	preserve	-	Proto-Carbuncle			DEBUG-only dummy data
+8e55ebae38	DummyData.cs	751	preserve	-	Double Rush			DEBUG-only dummy data
+1f4335cf4e	DummyData.cs	756	preserve	-	2022-09-30T18:10:32.4240217+02:00			
+903e063a37	DummyData.cs	781	preserve	-	Sage			DEBUG-only dummy data
+da6b56f0f7	DummyData.cs	784	preserve	-	Panhaima			DEBUG-only dummy data
+28c74a214c	DummyData.cs	785	preserve	-	A magicked barrier is nullifying damage.			DEBUG-only dummy data
+7c498e3428	DummyData.cs	786	preserve	-	2022-09-30T18:10:33.4031393+02:00			
+edbc32de45	DummyData.cs	793	preserve	-	Sage			DEBUG-only dummy data
+bb1eebc9a0	DummyData.cs	796	preserve	-	Panhaimatinon			DEBUG-only dummy data
+980224d124	DummyData.cs	798	preserve	-	Stacks are consumed to restore the Panhaima barrier each time it is absorbed. Grants a healing effect when duration expires, its potency based on the number of remaining stacks.			DEBUG-only dummy data
+9421f8b21f	DummyData.cs	799	preserve	-	2022-09-30T18:10:33.4031492+02:00			
+c50ac188dc	DummyData.cs	804	preserve	-	2022-09-30T18:10:34.9313721+02:00			
+7823b1a206	DummyData.cs	809	preserve	-	2022-09-30T18:10:34.9313779+02:00			
+2032d95a22	DummyData.cs	816	preserve	-	Testing			DEBUG-only dummy data
+580e28f095	DummyData.cs	817	preserve	-	2022-09-29T19:55:43.9918+02:00			
+8841ea5a1b	DummyData.cs	823	preserve	-	Scholar			DEBUG-only dummy data
+ca0a29ae5e	DummyData.cs	826	preserve	-	Galvanize			DEBUG-only dummy data
+33c57ed49f	DummyData.cs	827	preserve	-	A magicked barrier is nullifying damage.			DEBUG-only dummy data
+26c55fe4e6	DummyData.cs	830	preserve	-	2022-09-29T19:54:41.4765639+02:00			
+eaa67c7da9	DummyData.cs	838	preserve	-	2022-09-29T19:54:41.5876295+02:00			
+9d823f6296	DummyData.cs	846	preserve	-	2022-09-29T19:54:42.2198938+02:00			
+8040d97d4b	DummyData.cs	854	preserve	-	2022-09-29T19:54:42.2199431+02:00			
+1034ebe5a9	DummyData.cs	862	preserve	-	2022-09-29T19:54:42.2199472+02:00			
+9a438f8c5d	DummyData.cs	870	preserve	-	2022-09-29T19:54:44.5526758+02:00			
+7bc3c98afa	DummyData.cs	878	preserve	-	2022-09-29T19:54:45.2197323+02:00			
+6e9a463a6a	DummyData.cs	886	preserve	-	2022-09-29T19:54:47.6016013+02:00			
+99745fc0e2	DummyData.cs	894	preserve	-	2022-09-29T19:54:50.5530659+02:00			
+dc74e8d07a	DummyData.cs	902	preserve	-	2022-09-29T19:54:53.5877742+02:00			
+323b8bd3c4	DummyData.cs	910	preserve	-	2022-09-29T19:54:56.5600275+02:00			
+51fcf6ef4c	DummyData.cs	915	preserve	-	White Mage			DEBUG-only dummy data
+5baa407696	DummyData.cs	917	preserve	-	Medica II			DEBUG-only dummy data
+e2e3e3a950	DummyData.cs	921	preserve	-	2022-09-29T19:54:57.3379329+02:00			
+b50c112259	DummyData.cs	941	preserve	-	White Mage			DEBUG-only dummy data
+b422201902	DummyData.cs	944	preserve	-	Medica II			DEBUG-only dummy data
+623cb61bac	DummyData.cs	945	preserve	-	Regenerating HP over time.			DEBUG-only dummy data
+efed973b43	DummyData.cs	948	preserve	-	2022-09-29T19:54:58.8863873+02:00			
+b57c3a35e3	DummyData.cs	956	preserve	-	2022-09-29T19:55:00.1998629+02:00			
+fd9f83aca8	DummyData.cs	961	preserve	-	White Mage			DEBUG-only dummy data
+1af69383a4	DummyData.cs	963	preserve	-	Medica II			DEBUG-only dummy data
+a5928ce3c9	DummyData.cs	967	preserve	-	2022-09-29T19:55:02.2206922+02:00			
+73be3c346b	DummyData.cs	986	preserve	-	2022-09-29T19:55:03.2550274+02:00			
+ca7e5d4524	DummyData.cs	994	preserve	-	White Mage			DEBUG-only dummy data
+749261a83d	DummyData.cs	997	preserve	-	Medica II			DEBUG-only dummy data
+6d1714c61e	DummyData.cs	998	preserve	-	Regenerating HP over time.			DEBUG-only dummy data
+9848720e9f	DummyData.cs	1001	preserve	-	2022-09-29T19:55:03.9976567+02:00			
+3941ef5717	DummyData.cs	1009	preserve	-	2022-09-29T19:55:06.1990313+02:00			
+276996d940	DummyData.cs	1017	preserve	-	2022-09-29T19:55:09.2762546+02:00			
+7f03b2f22a	DummyData.cs	1022	preserve	-	Scholar			DEBUG-only dummy data
+20180cf15c	DummyData.cs	1024	preserve	-	Succor			DEBUG-only dummy data
+10546ab39c	DummyData.cs	1028	preserve	-	2022-09-29T19:55:11.6235309+02:00			
+1ec2931ab1	DummyData.cs	1047	preserve	-	2022-09-29T19:55:12.2269096+02:00			
+c53e6438e5	DummyData.cs	1055	preserve	-	Scholar			DEBUG-only dummy data
+06270ab85d	DummyData.cs	1058	preserve	-	Galvanize			DEBUG-only dummy data
+e72ad1c261	DummyData.cs	1059	preserve	-	A magicked barrier is nullifying damage.			DEBUG-only dummy data
+6b68d11006	DummyData.cs	1062	preserve	-	2022-09-29T19:55:12.7409602+02:00			
+25f0ab5bc9	DummyData.cs	1070	preserve	-	2022-09-29T19:55:15.1716393+02:00			
+9601f8847d	DummyData.cs	1078	preserve	-	2022-09-29T19:55:18.2031049+02:00			
+f23fcf9805	DummyData.cs	1083	preserve	-	Scholar			DEBUG-only dummy data
+88c769cc11	DummyData.cs	1085	preserve	-	Succor			DEBUG-only dummy data
+e78bc6f63c	DummyData.cs	1089	preserve	-	2022-09-29T19:55:19.7206667+02:00			
+34f8dd4b4e	DummyData.cs	1108	preserve	-	Selene			DEBUG-only dummy data
+a7dcfdd1bf	DummyData.cs	1111	preserve	-	Whispering Dawn			DEBUG-only dummy data
+65af793dc3	DummyData.cs	1112	preserve	-	Regenerating HP over time.			DEBUG-only dummy data
+9e777b8b0e	DummyData.cs	1115	preserve	-	2022-09-29T19:55:21.8871376+02:00			
+b26dc8a857	DummyData.cs	1120	preserve	-	Hephaistos			DEBUG-only dummy data
+036bda239a	DummyData.cs	1122	preserve	-	Forcible Fire II			DEBUG-only dummy data
+cea8f8239d	DummyData.cs	1129	preserve	-	2022-09-29T19:55:21.9571395+02:00			
+8e87316556	DummyData.cs	1149	preserve	-	White Mage			DEBUG-only dummy data
+194ca7e93b	DummyData.cs	1152	preserve	-	Confession			DEBUG-only dummy data
+83fc81a12a	DummyData.cs	1153	preserve	-	Sins are confessed. Ready for Plenary Indulgence.			DEBUG-only dummy data
+0f91ebb34d	DummyData.cs	1156	preserve	-	2022-09-29T19:55:22.678862+02:00			
+f1c8176e06	DummyData.cs	1164	preserve	-	Hephaistos			DEBUG-only dummy data
+24cb698e9f	DummyData.cs	1167	preserve	-	Magic Vulnerability Up			DEBUG-only dummy data
+f325ca54b0	DummyData.cs	1168	preserve	-	Magic damage taken is increased.			DEBUG-only dummy data
+8f6147fd45	DummyData.cs	1171	preserve	-	2022-09-29T19:55:22.7416297+02:00			
+d442a61237	DummyData.cs	1176	preserve	-	White Mage			DEBUG-only dummy data
+007c12315a	DummyData.cs	1178	preserve	-	Afflatus Rapture			DEBUG-only dummy data
+3e736e7458	DummyData.cs	1182	preserve	-	2022-09-29T19:55:23.0054561+02:00			
+d4c9e96e0f	DummyData.cs	1200	preserve	-	Scholar			DEBUG-only dummy data
+a7430057be	DummyData.cs	1202	preserve	-	Succor			DEBUG-only dummy data
+446177c6eb	DummyData.cs	1206	preserve	-	2022-09-29T19:55:23.7000311+02:00			
+71184b433d	DummyData.cs	1224	preserve	-	White Mage			DEBUG-only dummy data
+8df8639504	DummyData.cs	1226	preserve	-	Assize			DEBUG-only dummy data
+7a244a4f94	DummyData.cs	1230	preserve	-	2022-09-29T19:55:23.7626569+02:00			
+fb39673329	DummyData.cs	1252	preserve	-	2022-09-29T19:55:23.9914224+02:00			
+59e3668785	DummyData.cs	1260	preserve	-	2022-09-29T19:55:24.2070599+02:00			
+a099051c55	DummyData.cs	1265	preserve	-	Scholar			DEBUG-only dummy data
+911e0e5682	DummyData.cs	1267	preserve	-	Indomitability			DEBUG-only dummy data
+1aa9e9eb61	DummyData.cs	1271	preserve	-	2022-09-29T19:55:24.4117998+02:00			
+5a6fa3a41e	DummyData.cs	1292	preserve	-	Scholar			DEBUG-only dummy data
+093b62feb9	DummyData.cs	1295	preserve	-	Galvanize			DEBUG-only dummy data
+51261a2577	DummyData.cs	1296	preserve	-	A magicked barrier is nullifying damage.			DEBUG-only dummy data
+f38304552e	DummyData.cs	1299	preserve	-	2022-09-29T19:55:24.8247652+02:00			
+5ef9fd3b51	DummyData.cs	1307	preserve	-	2022-09-29T19:55:27.2344709+02:00			
+2dea0e1fe4	DummyData.cs	1312	preserve	-	Hephaistos			DEBUG-only dummy data
+0b0696ef3e	DummyData.cs	1314	preserve	-	Forcible Difreeze			DEBUG-only dummy data
+eed60631c9	DummyData.cs	1321	preserve	-	2022-09-29T19:55:28.0611752+02:00			
+63915bda4f	DummyData.cs	1342	preserve	-	Hephaistos			DEBUG-only dummy data
+0a8c55e75a	DummyData.cs	1345	preserve	-	Magic Vulnerability Up			DEBUG-only dummy data
+4795ef393d	DummyData.cs	1346	preserve	-	Magic damage taken is increased.			DEBUG-only dummy data
+7fc1faab1b	DummyData.cs	1349	preserve	-	2022-09-29T19:55:28.7003957+02:00			
+d84b8840ff	DummyData.cs	1354	preserve	-	White Mage			DEBUG-only dummy data
+be6482394a	DummyData.cs	1356	preserve	-	Afflatus Rapture			DEBUG-only dummy data
+bdf8ebccec	DummyData.cs	1360	preserve	-	2022-09-29T19:55:30.1169648+02:00			
+eda5e589ba	DummyData.cs	1380	preserve	-	2022-09-29T19:55:30.1860675+02:00			
+3c19e3ed24	DummyData.cs	1388	preserve	-	2022-09-29T19:55:31.3667374+02:00			
+6a67bcbc91	DummyData.cs	1393	preserve	-	Warrior			DEBUG-only dummy data
+eeeb77c846	DummyData.cs	1395	preserve	-	Shake It Off			DEBUG-only dummy data
+a3d2cd0b69	DummyData.cs	1399	preserve	-	2022-09-29T19:55:31.6656228+02:00			
+16791b2653	DummyData.cs	1419	preserve	-	Warrior			DEBUG-only dummy data
+a8f6d20d63	DummyData.cs	1422	preserve	-	Shake It Off			DEBUG-only dummy data
+0bf86f9d99	DummyData.cs	1423	preserve	-	A highly effective defensive maneuver is nullifying damage.			DEBUG-only dummy data
+9b4d821eaf	DummyData.cs	1426	preserve	-	2022-09-29T19:55:32.9776557+02:00			
+54d468f792	DummyData.cs	1434	preserve	-	2022-09-29T19:55:33.234978+02:00			
+8023c20d38	DummyData.cs	1439	preserve	-	Scholar			DEBUG-only dummy data
+0d17c0162b	DummyData.cs	1441	preserve	-	Succor			DEBUG-only dummy data
+b37b1ff0ec	DummyData.cs	1445	preserve	-	2022-09-29T19:55:33.3403819+02:00			
+ec0d084181	DummyData.cs	1465	preserve	-	Scholar			DEBUG-only dummy data
+ca2aa518f1	DummyData.cs	1468	preserve	-	Galvanize			DEBUG-only dummy data
+3f79d2143f	DummyData.cs	1469	preserve	-	A magicked barrier is nullifying damage.			DEBUG-only dummy data
+1af3143a55	DummyData.cs	1472	preserve	-	2022-09-29T19:55:34.4577388+02:00			
+177be5b364	DummyData.cs	1477	preserve	-	Seraph			DEBUG-only dummy data
+81a7dc8c3e	DummyData.cs	1479	preserve	-	Consolation			DEBUG-only dummy data
+48f3696683	DummyData.cs	1483	preserve	-	2022-09-29T19:55:34.7766812+02:00			
+c0b98e7340	DummyData.cs	1501	preserve	-	White Mage			DEBUG-only dummy data
+6b2747e1d3	DummyData.cs	1503	preserve	-	Afflatus Rapture			DEBUG-only dummy data
+f97a690a7f	DummyData.cs	1507	preserve	-	2022-09-29T19:55:35.3260379+02:00			
+cd70d4eef1	DummyData.cs	1529	preserve	-	2022-09-29T19:55:36.1932848+02:00			
+6b967dd7d5	DummyData.cs	1537	preserve	-	Seraph			DEBUG-only dummy data
+9d9c83a7f8	DummyData.cs	1540	preserve	-	Seraphic Veil			DEBUG-only dummy data
+076e513fa5	DummyData.cs	1541	preserve	-	A holy barrier is nullifying damage.			DEBUG-only dummy data
+4af94ac744	DummyData.cs	1544	preserve	-	2022-09-29T19:55:36.3739846+02:00			
+fbb6cf8295	DummyData.cs	1552	preserve	-	2022-09-29T19:55:39.2069314+02:00			
+3bdc1f5e91	DummyData.cs	1560	preserve	-	Scholar			DEBUG-only dummy data
+7395815496	DummyData.cs	1563	preserve	-	Lucid Dreaming			DEBUG-only dummy data
+03566e0600	DummyData.cs	1564	preserve	-	Restoring MP over time.			DEBUG-only dummy data
+64dd79bf4e	DummyData.cs	1567	preserve	-	2022-09-29T19:55:39.4847986+02:00			
+16f1f8a941	DummyData.cs	1572	preserve	-	Hephaistos			DEBUG-only dummy data
+35e3c6360b	DummyData.cs	1574	preserve	-	Forcible Trifire			DEBUG-only dummy data
+a4820416dd	DummyData.cs	1581	preserve	-	2022-09-29T19:55:40.873757+02:00			
+4b1097ed9e	DummyData.cs	1601	preserve	-	Hephaistos			DEBUG-only dummy data
+b819295192	DummyData.cs	1603	preserve	-	Forcible Failure			DEBUG-only dummy data
+f55b79543c	DummyData.cs	1610	preserve	-	2022-09-29T19:55:41.0267921+02:00			
+e25747c6d6	DummyData.cs	1631	preserve	-	Hephaistos			DEBUG-only dummy data
+7fe2c5115f	DummyData.cs	1633	preserve	-	Forcible Failure			DEBUG-only dummy data
+e49631fbfa	DummyData.cs	1640	preserve	-	2022-09-29T19:55:41.0268404+02:00			
+29a31f669c	DummyData.cs	1664	preserve	-	Hephaistos			DEBUG-only dummy data
+718f32b409	DummyData.cs	1667	preserve	-	Magic Vulnerability Up			DEBUG-only dummy data
+2d8d6ee84f	DummyData.cs	1668	preserve	-	Magic damage taken is increased.			DEBUG-only dummy data
+5576f6cc91	DummyData.cs	1671	preserve	-	2022-09-29T19:55:41.5219014+02:00			
+0581211f7f	DummyData.cs	1676	preserve	-	Seraph			DEBUG-only dummy data
+e7b8558cea	DummyData.cs	1678	preserve	-	Consolation			DEBUG-only dummy data
+97ad71453b	DummyData.cs	1682	preserve	-	2022-09-29T19:55:41.645083+02:00			
+a97fcb5fe1	DummyData.cs	1700	preserve	-	Liturgic Bell			DEBUG-only dummy data
+f7124624c4	DummyData.cs	1702	preserve	-	Liturgy of the Bell			DEBUG-only dummy data
+ac2818dcb3	DummyData.cs	1705	preserve	-	2022-09-29T19:55:41.6451593+02:00			
+3289fda048	Events/CombatEventCapture.cs	32	preserve	-	E8 ?? ?? ?? ?? 0F B7 0B 83 E9 64			
+6594567983	Events/CombatEventCapture.cs	35	preserve	-	48 8B C4 44 88 40 18 89 48 08			
+0e9676b933	Events/CombatEventCapture.cs	114	translate	P1	Auto-attack	Auto-attack=自動攻擊#Addon:9609:0	自動攻擊	
+7924835b3a	Events/CombatEventCapture.cs	114	preserve	-				
+8dcf7b9a03	Events/CombatEventCapture.cs	130	preserve	-				
+1ee141b540	Events/CombatEventCapture.cs	139	log	-	Caught unexpected exception			
+3851436628	Events/CombatEventCapture.cs	165	preserve	-				
+94fadf3c3e	Events/CombatEventCapture.cs	185	log	-	Caught unexpected exception			
+c28601928a	Events/CombatEventCapture.cs	227	log	-	Caught unexpected exception			
+b10c94acc5	Events/CombatEventCapture.cs	270	log	-	Error while clearing events			
+5becc6610a	Events/Death.cs	18	translate	P1	{0} seconds ago		{0} 秒前	
+bbf46442de	Events/Death.cs	21	translate	P1	{0} minutes ago		{0} 分鐘前	
+96c968cbef	Events/Death.cs	21	translate	P1	about a minute ago		約 1 分鐘前	
+ccd42b0772	Events/Death.cs	23	translate	P1	{0} hours ago		{0} 小時前	
+be92e85e4e	Events/Death.cs	23	translate	P1	about an hour ago		約 1 小時前	
+df89e8fe87	UI/ConfigWindow.cs	16	translate	P0	Death Recap Config		Death Recap 設定	
+55e1d303ef	UI/ConfigWindow.cs	25	translate	P1	Capture Settings		記錄設定	
+9f05783814	UI/ConfigWindow.cs	31	translate	P1	Capture {0}		記錄{0}	
+949b665801	UI/ConfigWindow.cs	37	translate	P1	On Death		死亡時	
+f1f6ef5f20	UI/ConfigWindow.cs	38	internal-id	-				
+620671daec	UI/ConfigWindow.cs	38	translate	P1	Do Nothing	Nothing=無#Addon:622:0	無動作	
+ceddfdb6d7	UI/ConfigWindow.cs	38	translate	P1	Chat Message	Chat=聊天#Addon:1212:0	聊天訊息	
+b1554182a7	UI/ConfigWindow.cs	38	translate	P1	Show Popup		顯示彈出視窗	
+b899d4d306	UI/ConfigWindow.cs	38	translate	P1	Open Recap		開啟回顧視窗	
+71995025ab	UI/ConfigWindow.cs	44	translate	P1	Only in instances		僅限副本中	
+51c3dd0b0a	UI/ConfigWindow.cs	52	translate	P1	Disable in PvP	PvP=PvP#Addon:7744:0	在 PvP 中停用	
+6714729162	UI/ConfigWindow.cs	64	translate	P1	General Settings	General Settings=基本設定#Addon:7790:0	基本設定	
+5f1c465ffd	UI/ConfigWindow.cs	69	translate	P1	Chat Message Type	Chat=聊天#Addon:1212:0	聊天訊息類型	
+a178aa3332	UI/ConfigWindow.cs	72	internal-id	-				
+e656fd8af6	UI/ConfigWindow.cs	81	translate	P1	Show chat tip		顯示聊天提示	
+d504a58248	UI/ConfigWindow.cs	89	translate	P1	Keep Events for (sec)		事件保留時間（秒）	
+c8741f09f4	UI/ConfigWindow.cs	92	internal-id	-				
+099be4a7be	UI/ConfigWindow.cs	99	translate	P1	Keep Deaths for (min)		死亡記錄保留時間（分）	
+14860ceb9c	UI/ConfigWindow.cs	102	internal-id	-				
+59deffaa0d	UI/ConfigWindow.cs	110	translate	P1	"Filter category of the ""Chat Message"" death notification.\n"	Chat=聊天#Addon:1212:0	「聊天訊息」死亡通知的篩選類別。\n	
+9d7d4ed515	UI/ConfigWindow.cs	111	translate	P1	"""Debug"" will show up in all chat tabs regardless of configuration.\n"		無論設定為何，「Debug」都會顯示在所有聊天分頁中。\n	
+241aa545c2	UI/ConfigWindow.cs	112	translate	P1	Note that this will only affect the way the notification is displayed to you. They will never be visible to others.		請注意，這只會影響通知顯示給你的方式，永遠不會被其他人看見。	
+36b86478c2	UI/ConfigWindow.cs	118	translate	P1	Prints the command in the chat to reopen the window the first time you close the Death Recap.	!The First=第一世界#PlaceName:3701:0	首次關閉 Death Recap 視窗時，在聊天中顯示重新開啟視窗的指令。	
+a63c8e75ef	UI/ConfigWindow.cs	124	translate	P1	Will only show a death notification when in an instance (e.g. a Dungeon)	!instance=分線#glossary	僅在副本（例如迷宮挑戰）中顯示死亡通知	ContentType:2:0 Dungeons=迷宮挑戰; instance here means instanced duty, not zone instance
+e67c5ddea1	UI/DeathRecapWindow.cs	35	preserve	-	Death Recap			plugin name
+479124e846	UI/DeathRecapWindow.cs	61	preserve	-	FilterButton			
+a1fda2b133	UI/DeathRecapWindow.cs	62	internal-id	-	death_recap_filter			
+95f2d3136f	UI/DeathRecapWindow.cs	64	translate	P1	Filter events		篩選事件	
+d4c1f770e4	UI/DeathRecapWindow.cs	70	internal-id	-	death_recap_filter			
+85ce9bcfc0	UI/DeathRecapWindow.cs	71	translate	P1	Row filters		列篩選	
+45f509bad3	UI/DeathRecapWindow.cs	84	translate	P1	Show damage		顯示傷害	
+f446da62de	UI/DeathRecapWindow.cs	85	translate	P1	Show healing		顯示治療	
+4f56d9ac55	UI/DeathRecapWindow.cs	86	translate	P1	Show debuffs		顯示減益效果	
+5592b53493	UI/DeathRecapWindow.cs	87	translate	P1	Show buffs		顯示增益效果	
+9552ef8ec4	UI/DeathRecapWindow.cs	92	internal-id	-	Histogram Button			ImGuiComponents.IconButton id
+146abb0d3f	UI/DeathRecapWindow.cs	98	translate	P1	Switch to detailed view		切換至詳細檢視	
+c5238143a2	UI/DeathRecapWindow.cs	98	translate	P1	Switch to histogram (experimental)		切換至直方圖（實驗性）	
+787d5d82bf	UI/DeathRecapWindow.cs	102	internal-id	-	Clear All Button			ImGuiComponents.IconButton id
+45132c3b66	UI/DeathRecapWindow.cs	103	internal-id	-	death_recap_clearall			
+59416862f9	UI/DeathRecapWindow.cs	106	translate	P1	Clear all events		清除所有事件	
+1997555b99	UI/DeathRecapWindow.cs	109	internal-id	-	death_recap_clearall			
+addf3a81a5	UI/DeathRecapWindow.cs	110	translate	P1	Are you sure?		確定要清除嗎？	
+5f71b04263	UI/DeathRecapWindow.cs	111	translate	P1	Yes		是	
+c9f4026fed	UI/DeathRecapWindow.cs	117	translate	P1	No		否	
+e603bf1a88	UI/DeathRecapWindow.cs	127	internal-id	-	Copy To Clipboard Button			ImGuiComponents.IconButton id (DEBUG)
+45146a2dfb	UI/DeathRecapWindow.cs	133	translate	P2	Copy combat events as JSON		將戰鬥事件複製為 JSON	
+80409044f9	UI/DeathRecapWindow.cs	145	translate	P1	Configuration		設定	
+bd06626d7f	UI/DeathRecapWindow.cs	152	translate	P1	Deaths		死亡記錄	
+c35527f142	UI/DeathRecapWindow.cs	168	log	-	Failed to draw window			
+766ef5f92a	UI/DeathRecapWindow.cs	174	translate	P0	[DeathRecap] Tip: You can reopen this window using /dr or /deathrecap	!You=自己#Addon:1227:0;!You=自己拿著花束#Addon:1522:0	[DeathRecap] 提示：你可以使用 /dr 或 /deathrecap 重新開啟此視窗	
+5a71b7a479	UI/DeathRecapWindow.cs	188	translate	P1	Player	Player=玩家#Addon:973:0	玩家	
+1dc49368c7	UI/DeathRecapWindow.cs	191	preserve	-				
+5f1980e3fc	UI/DeathRecapWindow.cs	218	internal-id	-	deathrecap			
+1724b25caa	UI/DeathRecapWindow.cs	221	translate	P1	Time		時間	
+9eb3e2840f	UI/DeathRecapWindow.cs	222	translate	P1	Amount		數值	
+5ed1a954d4	UI/DeathRecapWindow.cs	223	translate	P1	Ability		技能	
+ab6906f911	UI/DeathRecapWindow.cs	224	translate	P1	Source		來源	
+cec3ce6139	UI/DeathRecapWindow.cs	225	translate	P1	HP Before		先前 HP	
+53c1a15690	UI/DeathRecapWindow.cs	226	translate	P1	Status Effects	Effects=效果#Addon:991:0	狀態效果	
+85c5e655a9	UI/DeathRecapWindow.cs	248	preserve	-	+{0:N0}			
+fff4451565	UI/DeathRecapWindow.cs	252	translate	P1	Regen	Regen=生命再生#BaseParam:53:1	生命再生	
+f9704321cd	UI/DeathRecapWindow.cs	267	preserve	-	-{0:N0}			
+f667dab7de	UI/DeathRecapWindow.cs	271	translate	P1	DoT damage		持續傷害	
+9c8a2ccace	UI/DeathRecapWindow.cs	286	preserve	-	-{0:N0}{1}			
+9403a38332	UI/DeathRecapWindow.cs	286	preserve	-	!!			
+ecbf8df542	UI/DeathRecapWindow.cs	286	preserve	-	!			
+ec284baa6b	UI/DeathRecapWindow.cs	286	preserve	-				
+958d5a4f74	UI/DeathRecapWindow.cs	291	translate	P1	{0} Damage	Damage=傷害#Addon:267:0	{0} 傷害	
+5539aef761	UI/DeathRecapWindow.cs	293	translate	P1	Critical Hit	Critical Hit=暴擊#Addon:3241:0	暴擊	
+a1c2631dbc	UI/DeathRecapWindow.cs	295	translate	P1	Direct Hit (+25%)		直擊（+25%）	Addon:3240:0 Direct Hit Rate=直擊
+3edc388190	UI/DeathRecapWindow.cs	297	translate	P1	Parried (-20%)		招架（-20%）	
+ff71c14649	UI/DeathRecapWindow.cs	299	translate	P1	Blocked (-15%)		格擋（-15%）	Addon:270:0 Block Rate=格擋發動力
+2dcf44a1ec	UI/DeathRecapWindow.cs	309	preserve	-	{0}			
+187771dc92	UI/DeathRecapWindow.cs	314	preserve	-				
+d78c06c538	UI/DeathRecapWindow.cs	330	preserve	-	+{0:N0}{1}			
+3673f002e3	UI/DeathRecapWindow.cs	330	preserve	-	!			
+fc722dc30a	UI/DeathRecapWindow.cs	330	preserve	-				
+09679923a9	UI/DeathRecapWindow.cs	341	preserve	-				
+1054e50409	UI/DeathRecapWindow.cs	361	preserve	-	{0:N0}s			
+7d91e68a37	UI/DeathRecapWindow.cs	368	preserve	-				
+d2c32fa7f7	UI/DeathRecapWindow.cs	377	preserve	-				
+04cfceca63	UI/DeathRecapWindow.cs	444	preserve	-				
+592aaa10b5	UI/DeathRecapWindow.cs	457	preserve	-	HoT			
+35a0282fdd	UI/DeathRecapWindow.cs	467	preserve	-	DoT			
+82462dbe33	UI/DeathRecapWindow.cs	481	translate	P1	Healed for		受到治療	
+3d9dad41dd	UI/DeathRecapWindow.cs	483	preserve	-	{0:N0}			
+c92ea94447	UI/DeathRecapWindow.cs	485	translate	P1	from		，技能：	
+05794a780d	UI/DeathRecapWindow.cs	491	preserve	-	{0}			
+3884afd8f9	UI/DeathRecapWindow.cs	493	translate	P1	by {0}.		，來自 {0}。	
+2d677e99a0	UI/DeathRecapWindow.cs	493	preserve	-				
+d3cbef55cb	UI/DeathRecapWindow.cs	498	translate	P1	Took		受到傷害	
+47964d84ee	UI/DeathRecapWindow.cs	500	preserve	-	{0:N0}			
+f16f250633	UI/DeathRecapWindow.cs	502	translate	P1	from		，技能：	
+27ac67101e	UI/DeathRecapWindow.cs	508	preserve	-	{0}			
+b65ba025a8	UI/DeathRecapWindow.cs	510	translate	P1	by {0}.		，來自 {0}。	
+d8cdb734b9	UI/DeathRecapWindow.cs	510	preserve	-				
+0c3059d12c	UI/DeathRecapWindow.cs	515	translate	P1	Took		受到傷害	
+4f7e63d598	UI/DeathRecapWindow.cs	517	preserve	-	{0:N0}			
+352ab06932	UI/DeathRecapWindow.cs	519	translate	P1	from damage over time effect.	Damage Over Time=持續傷害#Status:979:0	，來自持續傷害效果。	
+2c5476b84e	UI/DeathRecapWindow.cs	522	translate	P1	Recovered		恢復了	
+0dfbe8e56c	UI/DeathRecapWindow.cs	524	preserve	-	{0:N0}			
+650068ee15	UI/DeathRecapWindow.cs	526	translate	P1	HP from healing over time effect.		HP，來自持續治療效果。	
+be351701d4	UI/DeathRecapWindow.cs	531	preserve	-	HP: {0:N0} ({1:P1}) → {2:N0} ({3:P1})			numeric HP transition
+9336d12bea	UI/DeathRecapWindow.cs	534	translate	P1	Status Effects	Effects=效果#Addon:991:0	狀態效果	
+0094bfa62c	UI/DeathRecapWindow.cs	544	preserve	-	|			
+750fef54c2	UI/DeathRecapWindow.cs	583	preserve	-	{0}{1:N0}			
+29bac914ea	UI/DeathRecapWindow.cs	583	preserve	-	+			
+370dc64a14	UI/DeathRecapWindow.cs	583	preserve	-				
+c08aaadb82	UI/DeathRecapWindow.cs	596	preserve	-	N0			
+3b6d9fe02a	UI/DeathRecapWindow.cs	609	preserve	-	-{0}			
+ae6822b878	UI/DeathRecapWindow.cs	659	preserve	-	|			
+bcc69f50e2	UI/DeathRecapWindow.cs	703	preserve	-	{0:N0}			
+b0a79bbdf7	UI/DeathRecapWindow.cs	732	translate	P1	Overkill by {0:N0}		溢傷 {0:N0}	
+d3146b6184	UI/DeathRecapWindow.cs	739	preserve	-	{0:N1}s			
+286ee04497	UI/NotificationHandler.cs	22	internal-id	-				
+28f7a8a30d	UI/NotificationHandler.cs	57	internal-id	-	###deathRecapPopup			
+35a5a7f057	UI/NotificationHandler.cs	57	translate	P0	(Drag me somewhere)		（拖曳到任意位置）	workaround for inventory.py keeping ###deathRecapPopup on assignment
+9cb5bab49a	UI/NotificationHandler.cs	57	internal-id	-	###deathRecapPopup			
+b9b6f08bcc	UI/NotificationHandler.cs	61	translate	P0	Show Death Recap ({0:N0}s)		顯示 Death Recap（{0:N0} 秒）	
+4cba0d7128	UI/NotificationHandler.cs	80	preserve	-	 			
+2993411a35	UI/NotificationHandler.cs	84	preserve	-	\n			
+803bd2e0aa	UI/NotificationHandler.cs	113	translate	P0	 has died 		 已死亡 	
+098f49faaf	UI/NotificationHandler.cs	113	translate	P0	[ Show Death Recap ]		[ 顯示 Death Recap ]	
+4272832c99	UI/NotificationHandler.cs	116	translate	P0	 has died 		 已死亡 	
+a18712158d	UI/NotificationHandler.cs	116	translate	P0	[ Show Death Recap ]		[ 顯示 Death Recap ]	
