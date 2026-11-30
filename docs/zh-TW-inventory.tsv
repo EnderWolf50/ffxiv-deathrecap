@@ -1,7 +1,7 @@
 id	file	line	state	priority	en	terms	zh	note
-3109c0cb94	Configuration.cs	46	translate	P1	Self	Self=自己#Addon:3991:0	自己	
-3df4137dd5	Configuration.cs	47	translate	P1	Party	Party=小隊#Addon:310:0	小隊	
-407c851c1b	Configuration.cs	48	translate	P1	Others	Others=其他玩家#Addon:12369:0	其他玩家	
+3109c0cb94	Configuration.cs	46	translate	P1	Self	Self=自己#Addon:3991:0	自己	wrapped at use: UI/ConfigWindow.cs:31
+3df4137dd5	Configuration.cs	47	translate	P1	Party	Party=小隊#Addon:310:0	小隊	wrapped at use: UI/ConfigWindow.cs:31
+407c851c1b	Configuration.cs	48	translate	P1	Others	Others=其他玩家#Addon:12369:0	其他玩家	wrapped at use: UI/ConfigWindow.cs:31
 edd97e7260	Configuration.cs	54	external-schema	-	Capture{0}			v0 config migration key
 894706b8d5	Configuration.cs	55	external-schema	-	{0}Notification			v0 config migration key
 b6e086cb9a	Configuration.cs	56	external-schema	-	{0}NotificationOnlyInstances			v0 config migration key
