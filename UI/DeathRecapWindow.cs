@@ -306,7 +306,7 @@ public class DeathRecapWindow : Window {
                                     InlineIcon(img);
 
                                 ImGui.AlignTextToFramePadding();
-                                ImGuiHelper.TextColored(ColorAction, $"{dt.Action}");
+                                ImGuiHelper.TextColored(ColorAction, ActionName(dt.Action));
                             }
 
                             ImGui.TableNextColumn(); // Source
@@ -459,7 +459,7 @@ public class DeathRecapWindow : Window {
                     break;
                 case CombatEvent.DamageTaken dt:
                     change = -dt.Amount;
-                    text = dt.Action;
+                    text = ActionName(dt.Action);
                     numCol = dt.DamageType == DamageType.Magic ? ColorMagicDamage : ColorPhysicalDamage;
                     break;
                 case CombatEvent.DoT dot:
@@ -505,7 +505,7 @@ public class DeathRecapWindow : Window {
                             InlineIcon(img);
                         }
 
-                        ImGuiHelper.TextColored(ColorAction, $"{dt.Action}");
+                        ImGuiHelper.TextColored(ColorAction, ActionName(dt.Action));
                         ImGui.SameLine(0, 4);
                         ImGui.TextUnformatted(Loc.F("by {0}.", dt.Source ?? ""));
 
@@ -622,6 +622,9 @@ public class DeathRecapWindow : Window {
 
         ImGui.PopClipRect();
     }
+
+    // The event data keeps the English "Auto-attack", which the JSON export carries; it is translated where drawn.
+    private static string ActionName(string action) => action == "Auto-attack" ? Loc.T("Auto-attack") : action;
 
     private static void RenderFrame(Vector2 pMin, Vector2 pMax, uint fillCol, bool border, float rounding) {
         var drawList = ImGui.GetWindowDrawList();

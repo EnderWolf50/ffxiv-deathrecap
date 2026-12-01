@@ -325,7 +325,7 @@ f7124624c4	DummyData.cs	1702	preserve	-	Liturgy of the Bell			DEBUG-only dummy d
 ac2818dcb3	DummyData.cs	1705	preserve	-	2022-09-29T19:55:41.6451593+02:00			
 3289fda048	Events/CombatEventCapture.cs	32	preserve	-	E8 ?? ?? ?? ?? 0F B7 0B 83 E9 64			
 6594567983	Events/CombatEventCapture.cs	35	preserve	-	48 8B C4 44 88 40 18 89 48 08			
-0e9676b933	Events/CombatEventCapture.cs	114	translate	P1	Auto-attack	Auto-attack=自動攻擊#Addon:9609:0	自動攻擊	
+0e9676b933	Events/CombatEventCapture.cs	114	translate	P1	Auto-attack	Auto-attack=自動攻擊#Addon:9609:0	自動攻擊	breakage item 19: the event data keeps English (JSON clipboard export); wrapped at use: UI/DeathRecapWindow.cs:627 (ActionName)
 7924835b3a	Events/CombatEventCapture.cs	114	preserve	-				
 8dcf7b9a03	Events/CombatEventCapture.cs	130	preserve	-				
 1ee141b540	Events/CombatEventCapture.cs	139	log	-	Caught unexpected exception			
@@ -454,7 +454,6 @@ ec284baa6b	UI/DeathRecapWindow.cs	286	preserve	-
 a1c2631dbc	UI/DeathRecapWindow.cs	295	translate	P1	Direct Hit (+25%)		直擊（+25%）	Addon:3240:0 Direct Hit Rate=直擊
 3edc388190	UI/DeathRecapWindow.cs	297	translate	P1	Parried (-20%)		招架（-20%）	
 ff71c14649	UI/DeathRecapWindow.cs	299	translate	P1	Blocked (-15%)		格擋（-15%）	Addon:270:0 Block Rate=格擋發動力
-2dcf44a1ec	UI/DeathRecapWindow.cs	309	preserve	-	{0}			
 187771dc92	UI/DeathRecapWindow.cs	314	preserve	-				
 d78c06c538	UI/DeathRecapWindow.cs	330	preserve	-	+{0:N0}{1}			
 3673f002e3	UI/DeathRecapWindow.cs	330	preserve	-	!			
@@ -475,7 +474,6 @@ c92ea94447	UI/DeathRecapWindow.cs	485	translate	P1	from		，技能：
 d3cbef55cb	UI/DeathRecapWindow.cs	498	translate	P1	Took		受到傷害	
 47964d84ee	UI/DeathRecapWindow.cs	500	preserve	-	{0:N0}			
 f16f250633	UI/DeathRecapWindow.cs	502	translate	P1	from		，技能：	
-27ac67101e	UI/DeathRecapWindow.cs	508	preserve	-	{0}			
 b65ba025a8	UI/DeathRecapWindow.cs	510	translate	P1	by {0}.		，來自 {0}。	
 d8cdb734b9	UI/DeathRecapWindow.cs	510	preserve	-				
 0c3059d12c	UI/DeathRecapWindow.cs	515	translate	P1	Took		受到傷害	
@@ -492,10 +490,12 @@ be351701d4	UI/DeathRecapWindow.cs	531	preserve	-	HP: {0:N0} ({1:P1}) → {2:N0} 
 370dc64a14	UI/DeathRecapWindow.cs	583	preserve	-				
 c08aaadb82	UI/DeathRecapWindow.cs	596	preserve	-	N0			
 3b6d9fe02a	UI/DeathRecapWindow.cs	609	preserve	-	-{0}			
-ae6822b878	UI/DeathRecapWindow.cs	659	preserve	-	|			
-bcc69f50e2	UI/DeathRecapWindow.cs	703	preserve	-	{0:N0}			
-b0a79bbdf7	UI/DeathRecapWindow.cs	732	translate	P1	Overkill by {0:N0}		溢傷 {0:N0}	
-d3146b6184	UI/DeathRecapWindow.cs	739	preserve	-	{0:N1}s			
+5a354e61b8	UI/DeathRecapWindow.cs	627	parser	-	Auto-attack			
+c5556cc834	UI/DeathRecapWindow.cs	627	translate	P1	Auto-attack	Auto-attack=物理自動攻擊#Addon:286:0;Auto-attack=自動攻擊#Addon:9609:0	自動攻擊	
+ae6822b878	UI/DeathRecapWindow.cs	662	preserve	-	|			
+bcc69f50e2	UI/DeathRecapWindow.cs	706	preserve	-	{0:N0}			
+b0a79bbdf7	UI/DeathRecapWindow.cs	735	translate	P1	Overkill by {0:N0}		溢傷 {0:N0}	
+d3146b6184	UI/DeathRecapWindow.cs	742	preserve	-	{0:N1}s			
 286ee04497	UI/NotificationHandler.cs	22	internal-id	-				
 28f7a8a30d	UI/NotificationHandler.cs	57	internal-id	-	###deathRecapPopup			
 35a5a7f057	UI/NotificationHandler.cs	57	translate	P0	(Drag me somewhere)		（拖曳到任意位置）	workaround for inventory.py keeping ###deathRecapPopup on assignment

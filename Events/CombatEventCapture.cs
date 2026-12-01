@@ -111,7 +111,7 @@ public class CombatEventCapture : IDisposable {
                                     Snapshot = p.Snapshot(true, additionalStatus),
                                     Source = source,
                                     Amount = amount,
-                                    Action = action?.ActionCategory.RowId == 1 ? Loc.T("Auto-attack") : action?.Name.ExtractText() ?? "",
+                                    Action = action?.ActionCategory.RowId == 1 ? "Auto-attack" : action?.Name.ExtractText() ?? "",
                                     Icon = action?.Icon,
                                     Crit = (actionEffect.Param0 & 0x20) == 0x20,
                                     DirectHit = (actionEffect.Param0 & 0x40) == 0x40,

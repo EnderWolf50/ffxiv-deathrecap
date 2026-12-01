@@ -26,6 +26,7 @@ The reference has 2 commits affecting 4 distinct files; `DeathRecap.yaml` partic
 All Action/Status lookups in `Events/CombatEventCapture.cs` and `UI/DeathRecapWindow.cs` omit an explicit language. The target installation's `IDataManager.GetExcelSheet` XML documentation says an omitted/null language uses the default language. There are no `ClientLanguage` switches, explicit English-sheet reads, or game-dialog/chat-text parsers in the source. The Taiwan text dump inspected during the audit contains Action and Status strings. No language adapter or translated text is required by the source audit.
 - Traditional Chinese, gap round: the Chat Message Type combo in `UI/ConfigWindow.cs` drew Dalamud's `XivChatTypeInfo` names (or the enum name); `ChatTypeName` now maps each `XivChatType` to a `Loc.T` literal holding that same English text, with channel names from the Taiwan chat log filter rows, and the tooltip names the Debug type as 「除錯」 to match.
 - Traditional Chinese, review fixes: the Chat Message Type combo in `UI/ConfigWindow.cs` uses `Loc.Label`, so each item keeps its English ID under `tw`. Dalamud names both `Party` and `CrossParty` "Party"; `CrossPartyName` keeps that English but renders `CrossParty` under its own key `Cross-world Party`, 「跨界組隊」 (Addon 10902), where it had shown 「小隊」 twice.
+- Translation breakage fix: an auto-attack is stored in the combat event as upstream's English `Auto-attack` again (`Events/CombatEventCapture.cs`), so the JSON clipboard export carries English whatever the language was when it was captured; `DeathRecapWindow.ActionName` translates it where the recap table, chart and summary draw it.
 
 ## Build and package
 
@@ -67,6 +68,7 @@ Pending in the Taiwan client:
 - With Dalamud language set to `tw`, the configuration's Chat Message Type combo lists 說話, 小隊, 通訊貝1 and the rest, and a chat death notification goes to the chosen channel; in English it lists Say, Party, Linkshell 1 as before.
 - With Dalamud language set to `tw`, open `/dr` and configuration, trigger a death notification (popup and chat link), and verify all labels, tooltips, relative timestamps, and chat messages display in Traditional Chinese; then switch Dalamud to English and verify the windows and notifications revert to English.
 - Chat Message Type combo after the review fixes: in English it lists the same names as upstream (`Party` twice); under `tw` Party reads 「小隊」 and CrossParty 「跨界組隊」, and picking either still saves that type.
+- Auto-attack after the breakage fix: die to auto-attacks with Dalamud language `tw`: the recap table, chart labels and summary read 自動攻擊; switch to English without a new death: the same recap reads `Auto-attack`; a Debug build's Copy combat events as JSON holds `Auto-attack`.
 
 No user decision blocks branch publication. Runtime confirmation remains a separate acceptance step.
 
