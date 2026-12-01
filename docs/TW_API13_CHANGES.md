@@ -24,6 +24,7 @@ Reference changes reviewed and skipped (counts are per category, with paths grou
 The reference has 2 commits affecting 4 distinct files; `DeathRecap.yaml` participates in both localization and metadata categories. `Events/`, `Game/`, `Extensions.cs`, and `Service.cs` are unchanged between the base and reference.
 
 All Action/Status lookups in `Events/CombatEventCapture.cs` and `UI/DeathRecapWindow.cs` omit an explicit language. The target installation's `IDataManager.GetExcelSheet` XML documentation says an omitted/null language uses the default language. There are no `ClientLanguage` switches, explicit English-sheet reads, or game-dialog/chat-text parsers in the source. The Taiwan text dump inspected during the audit contains Action and Status strings. No language adapter or translated text is required by the source audit.
+- Traditional Chinese, gap round: the Chat Message Type combo in `UI/ConfigWindow.cs` drew Dalamud's `XivChatTypeInfo` names (or the enum name); `ChatTypeName` now maps each `XivChatType` to a `Loc.T` literal holding that same English text, with channel names from the Taiwan chat log filter rows, and the tooltip names the Debug type as 「除錯」 to match.
 
 ## Build and package
 
@@ -62,6 +63,7 @@ Pending in the Taiwan client:
 - Capture self and party deaths, damage, direct healing, DoT/HoT, status changes, and source mitigation; confirm action/status names and icons from the client sheets.
 - Check the unchanged packed layouts `AddStatusEffect` in `Game/EffectResult.cs` and `StatusEffectAddEntry` in `Game/EffectResultEntry.cs`, including effect count, status ID, stack count, duration, and source actor. The reference changes no offsets or layouts. Signature matches do not validate packet layout or detour ABI.
 - Confirm HP/barrier snapshots (`Extensions.cs`), filters, notification modes, retention, detailed view, and the existing experimental histogram against live combat events.
+- With Dalamud language set to `tw`, the configuration's Chat Message Type combo lists 說話, 小隊, 通訊貝1 and the rest, and a chat death notification goes to the chosen channel; in English it lists Say, Party, Linkshell 1 as before.
 - With Dalamud language set to `tw`, open `/dr` and configuration, trigger a death notification (popup and chat link), and verify all labels, tooltips, relative timestamps, and chat messages display in Traditional Chinese; then switch Dalamud to English and verify the windows and notifications revert to English.
 
 No user decision blocks branch publication. Runtime confirmation remains a separate acceptance step.

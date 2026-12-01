@@ -69,7 +69,7 @@ public class ConfigWindow : Window {
         ImGui.TextUnformatted(Loc.T("Chat Message Type"));
         ImGui.SameLine();
         ImGui.SetNextItemWidth(150 * ImGuiHelpers.GlobalScale);
-        if (ImGui.Combo("##3", ref chatType, chatTypes.Select(t => t.GetAttribute<XivChatTypeInfoAttribute>()?.FancyName ?? t.ToString()).ToImmutableList(),
+        if (ImGui.Combo("##3", ref chatType, chatTypes.Select(ChatTypeName).ToImmutableList(),
                 10)) {
             conf.ChatType = chatTypes[chatType];
             conf.Save();
@@ -124,4 +124,49 @@ public class ConfigWindow : Window {
             ImGui.SetTooltip(Loc.T("Will only show a death notification when in an instance (e.g. a Dungeon)"));
         }
     }
+    // The chat type's name as Dalamud's XivChatTypeInfo gives it (the enum name where it has none), through the catalog.
+    private static string ChatTypeName(XivChatType type) => type switch {
+        XivChatType.None => Loc.T("None"),
+        XivChatType.Debug => Loc.T("Debug"),
+        XivChatType.Urgent => Loc.T("Urgent"),
+        XivChatType.Notice => Loc.T("Notice"),
+        XivChatType.Say => Loc.T("Say"),
+        XivChatType.Shout => Loc.T("Shout"),
+        XivChatType.TellOutgoing => Loc.T("TellOutgoing"),
+        XivChatType.TellIncoming => Loc.T("Tell"),
+        XivChatType.Party => Loc.T("Party"),
+        XivChatType.Alliance => Loc.T("Alliance"),
+        XivChatType.Ls1 => Loc.T("Linkshell 1"),
+        XivChatType.Ls2 => Loc.T("Linkshell 2"),
+        XivChatType.Ls3 => Loc.T("Linkshell 3"),
+        XivChatType.Ls4 => Loc.T("Linkshell 4"),
+        XivChatType.Ls5 => Loc.T("Linkshell 5"),
+        XivChatType.Ls6 => Loc.T("Linkshell 6"),
+        XivChatType.Ls7 => Loc.T("Linkshell 7"),
+        XivChatType.Ls8 => Loc.T("Linkshell 8"),
+        XivChatType.FreeCompany => Loc.T("Free Company"),
+        XivChatType.NoviceNetwork => Loc.T("Novice Network"),
+        XivChatType.CustomEmote => Loc.T("Custom Emotes"),
+        XivChatType.StandardEmote => Loc.T("Standard Emotes"),
+        XivChatType.Yell => Loc.T("Yell"),
+        XivChatType.CrossParty => Loc.T("Party"),
+        XivChatType.PvPTeam => Loc.T("PvP Team"),
+        XivChatType.Echo => Loc.T("Echo"),
+        XivChatType.SystemError => Loc.T("SystemError"),
+        XivChatType.SystemMessage => Loc.T("SystemMessage"),
+        XivChatType.GatheringSystemMessage => Loc.T("GatheringSystemMessage"),
+        XivChatType.ErrorMessage => Loc.T("ErrorMessage"),
+        XivChatType.NPCDialogue => Loc.T("NPCDialogue"),
+        XivChatType.NPCDialogueAnnouncements => Loc.T("NPCDialogueAnnouncements"),
+        XivChatType.RetainerSale => Loc.T("RetainerSale"),
+        XivChatType.CrossLinkShell1 => Loc.T("Crossworld Linkshell 1"),
+        XivChatType.CrossLinkShell2 => Loc.T("Crossworld Linkshell 2"),
+        XivChatType.CrossLinkShell3 => Loc.T("Crossworld Linkshell 3"),
+        XivChatType.CrossLinkShell4 => Loc.T("Crossworld Linkshell 4"),
+        XivChatType.CrossLinkShell5 => Loc.T("Crossworld Linkshell 5"),
+        XivChatType.CrossLinkShell6 => Loc.T("Crossworld Linkshell 6"),
+        XivChatType.CrossLinkShell7 => Loc.T("Crossworld Linkshell 7"),
+        XivChatType.CrossLinkShell8 => Loc.T("Crossworld Linkshell 8"),
+        _ => type.ToString(),
+    };
 }
