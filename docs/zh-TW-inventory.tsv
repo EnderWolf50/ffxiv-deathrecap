@@ -362,47 +362,50 @@ c8741f09f4	UI/ConfigWindow.cs	92	internal-id	-
 241aa545c2	UI/ConfigWindow.cs	112	translate	P1	Note that this will only affect the way the notification is displayed to you. They will never be visible to others.		請注意，這只會影響通知顯示給你的方式，永遠不會被其他人看見。	
 36b86478c2	UI/ConfigWindow.cs	118	translate	P1	Prints the command in the chat to reopen the window the first time you close the Death Recap.	!The First=第一世界#PlaceName:3701:0	首次關閉 Death Recap 視窗時，在聊天中顯示重新開啟視窗的指令。	
 a63c8e75ef	UI/ConfigWindow.cs	124	translate	P1	Will only show a death notification when in an instance (e.g. a Dungeon)	!instance=分流#glossary	僅在副本（例如迷宮挑戰）中顯示死亡通知	ContentType:2:0 Dungeons=迷宮挑戰; instance here means instanced duty, not zone instance
-4d209dffe9	UI/ConfigWindow.cs	129	translate	P1	None		無	
-33e94b0900	UI/ConfigWindow.cs	130	translate	P1	Debug		除錯	
-4fd347a5a4	UI/ConfigWindow.cs	131	translate	P1	Urgent	Urgent=緊急#Addon:2251:0	緊急	
-54f30facf4	UI/ConfigWindow.cs	132	translate	P1	Notice		通知	
-e6508ebc5d	UI/ConfigWindow.cs	133	translate	P1	Say	Say=說話#Addon:1907:0	說話	
-1cda592fa5	UI/ConfigWindow.cs	134	translate	P1	Shout	Shout=喊話#Addon:1908:0	喊話	
-1084a5771f	UI/ConfigWindow.cs	135	translate	P1	TellOutgoing	Tell=悄悄話#Addon:1909:0	發送的悄悄話	
-27e232673e	UI/ConfigWindow.cs	136	translate	P1	Tell	Tell=悄悄話#Addon:1909:0	悄悄話	
-f2c3d374ea	UI/ConfigWindow.cs	137	translate	P1	Party	Party=小隊#Addon:1910:0	小隊	
-5783ea26e1	UI/ConfigWindow.cs	138	translate	P1	Alliance	Alliance=團隊#Addon:1932:0	團隊	
-519c469675	UI/ConfigWindow.cs	139	translate	P1	Linkshell 1	Linkshell [1]=通訊貝1#Addon:4500:0	通訊貝1	
-6bbba1e141	UI/ConfigWindow.cs	140	translate	P1	Linkshell 2	Linkshell [2]=通訊貝2#Addon:4501:0	通訊貝2	
-373811a563	UI/ConfigWindow.cs	141	translate	P1	Linkshell 3	Linkshell [3]=通訊貝3#Addon:4502:0	通訊貝3	
-4e18c8cf13	UI/ConfigWindow.cs	142	translate	P1	Linkshell 4	Linkshell [4]=通訊貝4#Addon:4503:0	通訊貝4	
-b620ba94a1	UI/ConfigWindow.cs	143	translate	P1	Linkshell 5	Linkshell [5]=通訊貝5#Addon:4504:0	通訊貝5	
-e6d9e8aa81	UI/ConfigWindow.cs	144	translate	P1	Linkshell 6	Linkshell [6]=通訊貝6#Addon:4505:0	通訊貝6	
-c9cd078cf0	UI/ConfigWindow.cs	145	translate	P1	Linkshell 7	Linkshell [7]=通訊貝7#Addon:4506:0	通訊貝7	
-f70fa243a2	UI/ConfigWindow.cs	146	translate	P1	Linkshell 8	Linkshell [8]=通訊貝8#Addon:4507:0	通訊貝8	
-f646e563f0	UI/ConfigWindow.cs	147	translate	P1	Free Company	Free Company=公會#Addon:1933:0	公會	
-8a5b98baae	UI/ConfigWindow.cs	148	translate	P1	Novice Network	Novice Network=新人頻道#Addon:4508:0	新人頻道	
-38b6415994	UI/ConfigWindow.cs	149	translate	P1	Custom Emotes	Emotes=情感動作#Addon:1911:0	自訂情感動作	
-f63ffaaf2e	UI/ConfigWindow.cs	150	translate	P1	Standard Emotes	Emotes=情感動作#Addon:1911:0	標準情感動作	
-da938f5753	UI/ConfigWindow.cs	151	translate	P1	Yell	Yell=呼喊#Addon:1931:0	呼喊	
-093822e69b	UI/ConfigWindow.cs	152	translate	P1	Party	Party=小隊#Addon:1910:0	小隊	
-be3d4d00f1	UI/ConfigWindow.cs	153	translate	P1	PvP Team	PvP Team=戰隊#Addon:4398:0	戰隊	
-96aaa2857b	UI/ConfigWindow.cs	154	translate	P1	Echo	Echo=默語#Addon:1912:0	默語	
-59219cfa92	UI/ConfigWindow.cs	155	translate	P1	SystemError		系統錯誤	
-d751f76b73	UI/ConfigWindow.cs	156	translate	P1	SystemMessage	System Messages=系統資訊#Addon:1913:0	系統資訊	
-1a8f1e1a95	UI/ConfigWindow.cs	157	translate	P1	GatheringSystemMessage	Gathering System Messages=採集系統資訊#Addon:1915:0	採集系統資訊	
-78316416e4	UI/ConfigWindow.cs	158	translate	P1	ErrorMessage	Error Messages=錯誤資訊#Addon:1916:0	錯誤資訊	
-4f5512c7da	UI/ConfigWindow.cs	159	translate	P1	NPCDialogue	NPC Dialogue=NPC角色對話#Addon:1917:0	NPC角色對話	
-17a742c02e	UI/ConfigWindow.cs	160	translate	P1	NPCDialogueAnnouncements	NPC Dialogue=NPC角色對話#Addon:1917:0	NPC角色對話公告	
-67cae72984	UI/ConfigWindow.cs	161	translate	P1	RetainerSale	Retainer=僱員#Addon:532:0	僱員販售	
-8e09928c52	UI/ConfigWindow.cs	162	translate	P1	Crossworld Linkshell 1	Cross-world Linkshell [1]=跨界通訊貝1#Addon:4397:0	跨界通訊貝1	
-5c4d93c854	UI/ConfigWindow.cs	163	translate	P1	Crossworld Linkshell 2	Cross-world Linkshell [2]=跨界通訊貝2#Addon:8390:0	跨界通訊貝2	
-3210fcd21a	UI/ConfigWindow.cs	164	translate	P1	Crossworld Linkshell 3	Cross-world Linkshell [3]=跨界通訊貝3#Addon:8391:0	跨界通訊貝3	
-2ca4bd71f7	UI/ConfigWindow.cs	165	translate	P1	Crossworld Linkshell 4	Cross-world Linkshell [4]=跨界通訊貝4#Addon:8392:0	跨界通訊貝4	
-11b35c78d0	UI/ConfigWindow.cs	166	translate	P1	Crossworld Linkshell 5	Cross-world Linkshell [5]=跨界通訊貝5#Addon:8393:0	跨界通訊貝5	
-326270d8e8	UI/ConfigWindow.cs	167	translate	P1	Crossworld Linkshell 6	Cross-world Linkshell [6]=跨界通訊貝6#Addon:8394:0	跨界通訊貝6	
-e4de8901cb	UI/ConfigWindow.cs	168	translate	P1	Crossworld Linkshell 7	Cross-world Linkshell [7]=跨界通訊貝7#Addon:8395:0	跨界通訊貝7	
-429340e2b6	UI/ConfigWindow.cs	169	translate	P1	Crossworld Linkshell 8	Cross-world Linkshell [8]=跨界通訊貝8#Addon:8396:0	跨界通訊貝8	
+4d209dffe9	UI/ConfigWindow.cs	130	translate	P1	None		無	
+33e94b0900	UI/ConfigWindow.cs	131	translate	P1	Debug		除錯	
+4fd347a5a4	UI/ConfigWindow.cs	132	translate	P1	Urgent	Urgent=緊急#Addon:2251:0	緊急	
+54f30facf4	UI/ConfigWindow.cs	133	translate	P1	Notice		通知	
+e6508ebc5d	UI/ConfigWindow.cs	134	translate	P1	Say	Say=說話#Addon:1907:0	說話	
+1cda592fa5	UI/ConfigWindow.cs	135	translate	P1	Shout	Shout=喊話#Addon:1908:0	喊話	
+1084a5771f	UI/ConfigWindow.cs	136	translate	P1	TellOutgoing	Tell=悄悄話#Addon:1909:0	發送的悄悄話	
+27e232673e	UI/ConfigWindow.cs	137	translate	P1	Tell	Tell=悄悄話#Addon:1909:0	悄悄話	
+f2c3d374ea	UI/ConfigWindow.cs	138	translate	P1	Party	Party=小隊#Addon:1910:0	小隊	
+5783ea26e1	UI/ConfigWindow.cs	139	translate	P1	Alliance	Alliance=團隊#Addon:1932:0	團隊	
+519c469675	UI/ConfigWindow.cs	140	translate	P1	Linkshell 1	Linkshell [1]=通訊貝1#Addon:4500:0	通訊貝1	
+6bbba1e141	UI/ConfigWindow.cs	141	translate	P1	Linkshell 2	Linkshell [2]=通訊貝2#Addon:4501:0	通訊貝2	
+373811a563	UI/ConfigWindow.cs	142	translate	P1	Linkshell 3	Linkshell [3]=通訊貝3#Addon:4502:0	通訊貝3	
+4e18c8cf13	UI/ConfigWindow.cs	143	translate	P1	Linkshell 4	Linkshell [4]=通訊貝4#Addon:4503:0	通訊貝4	
+b620ba94a1	UI/ConfigWindow.cs	144	translate	P1	Linkshell 5	Linkshell [5]=通訊貝5#Addon:4504:0	通訊貝5	
+e6d9e8aa81	UI/ConfigWindow.cs	145	translate	P1	Linkshell 6	Linkshell [6]=通訊貝6#Addon:4505:0	通訊貝6	
+c9cd078cf0	UI/ConfigWindow.cs	146	translate	P1	Linkshell 7	Linkshell [7]=通訊貝7#Addon:4506:0	通訊貝7	
+f70fa243a2	UI/ConfigWindow.cs	147	translate	P1	Linkshell 8	Linkshell [8]=通訊貝8#Addon:4507:0	通訊貝8	
+f646e563f0	UI/ConfigWindow.cs	148	translate	P1	Free Company	Free Company=公會#Addon:1933:0	公會	
+8a5b98baae	UI/ConfigWindow.cs	149	translate	P1	Novice Network	Novice Network=新人頻道#Addon:4508:0	新人頻道	
+38b6415994	UI/ConfigWindow.cs	150	translate	P1	Custom Emotes	Emotes=情感動作#Addon:1911:0	自訂情感動作	
+f63ffaaf2e	UI/ConfigWindow.cs	151	translate	P1	Standard Emotes	Emotes=情感動作#Addon:1911:0	標準情感動作	
+da938f5753	UI/ConfigWindow.cs	152	translate	P1	Yell	Yell=呼喊#Addon:1931:0	呼喊	
+be3d4d00f1	UI/ConfigWindow.cs	154	translate	P1	PvP Team	PvP Team=戰隊#Addon:4398:0	戰隊	
+96aaa2857b	UI/ConfigWindow.cs	155	translate	P1	Echo	Echo=默語#Addon:1912:0	默語	
+59219cfa92	UI/ConfigWindow.cs	156	translate	P1	SystemError		系統錯誤	
+d751f76b73	UI/ConfigWindow.cs	157	translate	P1	SystemMessage	System Messages=系統資訊#Addon:1913:0	系統資訊	
+1a8f1e1a95	UI/ConfigWindow.cs	158	translate	P1	GatheringSystemMessage	Gathering System Messages=採集系統資訊#Addon:1915:0	採集系統資訊	
+78316416e4	UI/ConfigWindow.cs	159	translate	P1	ErrorMessage	Error Messages=錯誤資訊#Addon:1916:0	錯誤資訊	
+4f5512c7da	UI/ConfigWindow.cs	160	translate	P1	NPCDialogue	NPC Dialogue=NPC角色對話#Addon:1917:0	NPC角色對話	
+17a742c02e	UI/ConfigWindow.cs	161	translate	P1	NPCDialogueAnnouncements	NPC Dialogue=NPC角色對話#Addon:1917:0	NPC角色對話公告	
+67cae72984	UI/ConfigWindow.cs	162	translate	P1	RetainerSale	Retainer=僱員#Addon:532:0	僱員販售	
+8e09928c52	UI/ConfigWindow.cs	163	translate	P1	Crossworld Linkshell 1	Cross-world Linkshell [1]=跨界通訊貝1#Addon:4397:0	跨界通訊貝1	
+5c4d93c854	UI/ConfigWindow.cs	164	translate	P1	Crossworld Linkshell 2	Cross-world Linkshell [2]=跨界通訊貝2#Addon:8390:0	跨界通訊貝2	
+3210fcd21a	UI/ConfigWindow.cs	165	translate	P1	Crossworld Linkshell 3	Cross-world Linkshell [3]=跨界通訊貝3#Addon:8391:0	跨界通訊貝3	
+2ca4bd71f7	UI/ConfigWindow.cs	166	translate	P1	Crossworld Linkshell 4	Cross-world Linkshell [4]=跨界通訊貝4#Addon:8392:0	跨界通訊貝4	
+11b35c78d0	UI/ConfigWindow.cs	167	translate	P1	Crossworld Linkshell 5	Cross-world Linkshell [5]=跨界通訊貝5#Addon:8393:0	跨界通訊貝5	
+326270d8e8	UI/ConfigWindow.cs	168	translate	P1	Crossworld Linkshell 6	Cross-world Linkshell [6]=跨界通訊貝6#Addon:8394:0	跨界通訊貝6	
+e4de8901cb	UI/ConfigWindow.cs	169	translate	P1	Crossworld Linkshell 7	Cross-world Linkshell [7]=跨界通訊貝7#Addon:8395:0	跨界通訊貝7	
+429340e2b6	UI/ConfigWindow.cs	170	translate	P1	Crossworld Linkshell 8	Cross-world Linkshell [8]=跨界通訊貝8#Addon:8396:0	跨界通訊貝8	
+3b7f09b3a7	UI/ConfigWindow.cs	176	translate	P1	Cross-world Party	Cross-world Party=跨界組隊#Addon:10902:0	跨界組隊	CrossParty; Dalamud names it Party, which renders Party
+d594bf74b2	UI/ConfigWindow.cs	177	internal-id	-	Cross-world Party			compared with Loc.T result to detect an untranslated key
+9efd759b1d	UI/ConfigWindow.cs	177	preserve	-	Party			English rendering of CrossParty, as upstream (Dalamud FancyName)
+43efd2c81c	UI/ConfigWindow.cs	177	internal-id	-	###Party			
 e67c5ddea1	UI/DeathRecapWindow.cs	35	preserve	-	Death Recap			plugin name
 479124e846	UI/DeathRecapWindow.cs	61	preserve	-	FilterButton			
 a1fda2b133	UI/DeathRecapWindow.cs	62	internal-id	-	death_recap_filter			
